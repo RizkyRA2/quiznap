@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 840f70548ef5e6848bf92a23f3488c48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 44658989834909231
+    second: al hajj_0
+  - first:
+      213: 6675068449696826697
+    second: al hajj_1
+  - first:
+      213: -6880317560140461774
+    second: al hajj_2
+  - first:
+      213: 1078416849474311694
+    second: al hajj_3
+  - first:
+      213: 4833947065373983082
+    second: al hajj_4
+  - first:
+      213: -4011270576484875532
+    second: al hajj_5
+  - first:
+      213: 3043504994061023880
+    second: al hajj_6
+  - first:
+      213: -8222537778013604358
+    second: al hajj_7
+  - first:
+      213: -5263274321592067988
+    second: al hajj_8
+  - first:
+      213: -3331688420113949586
+    second: al hajj_9
+  - first:
+      213: -3178158373536669457
+    second: al hajj_10
+  - first:
+      213: -9001842738810932679
+    second: al hajj_11
+  - first:
+      213: -6629382729538701523
+    second: al hajj_12
+  - first:
+      213: -3560559389166164092
+    second: al hajj_13
+  - first:
+      213: 1113202800010647054
+    second: al hajj_14
+  - first:
+      213: -7142971267401637581
+    second: al hajj_15
+  - first:
+      213: -1220197801129631381
+    second: al hajj_16
+  - first:
+      213: 5900537059492171346
+    second: al hajj_17
+  - first:
+      213: 7217130905191459445
+    second: al hajj_18
+  - first:
+      213: 7001321855256089437
+    second: al hajj_19
+  - first:
+      213: 7276637619369477179
+    second: al hajj_20
+  - first:
+      213: -192530891707121980
+    second: al hajj_21
+  - first:
+      213: 5840868716814284643
+    second: al hajj_22
+  - first:
+      213: -6248966340092489851
+    second: al hajj_23
+  - first:
+      213: -1198856444824186967
+    second: al hajj_24
+  - first:
+      213: 6834914356704970164
+    second: al hajj_25
+  - first:
+      213: 8891355050598285785
+    second: al hajj_26
+  - first:
+      213: 2756463816623006845
+    second: al hajj_27
+  - first:
+      213: -658422878238579379
+    second: al hajj_28
+  - first:
+      213: -7669498309541844641
+    second: al hajj_29
+  - first:
+      213: -7836558676410422417
+    second: al hajj_30
+  - first:
+      213: 2710456849830869581
+    second: al hajj_31
+  - first:
+      213: 4658765698088689377
+    second: al hajj_32
+  - first:
+      213: 8998618952737118331
+    second: al hajj_33
+  - first:
+      213: -7978208940477443657
+    second: al hajj_34
+  - first:
+      213: -285957691022171268
+    second: al hajj_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: al hajj_0
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 761
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2633295d19ae9000800000000000000
+      internalID: 44658989834909231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_1
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 795
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945c893936b92ac50800000000000000
+      internalID: 6675068449696826697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_2
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 761
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23902fde1a33480a0800000000000000
+      internalID: -6880317560140461774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_3
+      rect:
+        serializedVersion: 2
+        x: 2193
+        y: 762
+        width: 51
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0656b0396e47fe00800000000000000
+      internalID: 1078416849474311694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_4
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 742
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6188ae9e31a51340800000000000000
+      internalID: 4833947065373983082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_5
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 801
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f284aec9aa1558c0800000000000000
+      internalID: -4011270576484875532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_6
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 708
+        width: 56
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a722bbaa3bc3a20800000000000000
+      internalID: 3043504994061023880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_7
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 631
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5f44da47da3ed80800000000000000
+      internalID: -8222537778013604358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_8
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 558
+        width: 332
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68d11af3e715f6b0800000000000000
+      internalID: -5263274321592067988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_9
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 720
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c53d0b80773c1d0800000000000000
+      internalID: -3331688420113949586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_10
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 734
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0e9614cc9e4e3d0800000000000000
+      internalID: -3178158373536669457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_11
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 729
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932be3d09b7031380800000000000000
+      internalID: -9001842738810932679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_12
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 720
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d277cbd0883bff3a0800000000000000
+      internalID: -6629382729538701523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_13
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 727
+        width: 49
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487a117a91a569ec0800000000000000
+      internalID: -3560559389166164092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_14
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 631
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06da917c04e27f00800000000000000
+      internalID: 1113202800010647054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_15
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 718
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33124b53a711fdc90800000000000000
+      internalID: -7142971267401637581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_16
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 733
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61a4f3909cf01fe0800000000000000
+      internalID: -1220197801129631381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_17
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 702
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e0f07713be2e150800000000000000
+      internalID: 5900537059492171346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_18
+      rect:
+        serializedVersion: 2
+        x: 2103
+        y: 729
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a2e6df156682460800000000000000
+      internalID: 7217130905191459445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_19
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 625
+        width: 199
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53d7bcf121b92160800000000000000
+      internalID: 7001321855256089437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_20
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 622
+        width: 177
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3403cd8c5fcbf460800000000000000
+      internalID: 7276637619369477179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_21
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 563
+        width: 98
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cef18f8c2ef35df0800000000000000
+      internalID: -192530891707121980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_22
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 523
+        width: 214
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3673865d62fee0150800000000000000
+      internalID: 5840868716814284643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_23
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 540
+        width: 132
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f0a6dd8363749a0800000000000000
+      internalID: -6248966340092489851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_24
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 523
+        width: 192
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af019d4a6ecc5fe0800000000000000
+      internalID: -1198856444824186967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_25
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 558
+        width: 265
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b50e9df46e7ade50800000000000000
+      internalID: 6834914356704970164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_26
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 614
+        width: 265
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d149c26f40746b70800000000000000
+      internalID: 8891355050598285785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_27
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 560
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d742802ac3de04620800000000000000
+      internalID: 2756463816623006845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_28
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 423
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45699671efccd6f0800000000000000
+      internalID: -658422878238579379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_29
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 290
+        width: 277
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59ac461ce7709590800000000000000
+      internalID: -7669498309541844641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_30
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 395
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b2d075763fe3390800000000000000
+      internalID: -7836558676410422417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_31
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 386
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a7131f42a7d9520800000000000000
+      internalID: 2710456849830869581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_32
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 291
+        width: 228
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eed95e18b247a040800000000000000
+      internalID: 4658765698088689377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_33
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 262
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b785ef2c24481ec70800000000000000
+      internalID: 8998618952737118331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_34
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 229
+        width: 98
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b11ffe2d35b74190800000000000000
+      internalID: -7978208940477443657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hajj_35
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 220
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7325ddbef2180cf0800000000000000
+      internalID: -285957691022171268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      al hajj_0: 44658989834909231
+      al hajj_1: 6675068449696826697
+      al hajj_10: -3178158373536669457
+      al hajj_11: -9001842738810932679
+      al hajj_12: -6629382729538701523
+      al hajj_13: -3560559389166164092
+      al hajj_14: 1113202800010647054
+      al hajj_15: -7142971267401637581
+      al hajj_16: -1220197801129631381
+      al hajj_17: 5900537059492171346
+      al hajj_18: 7217130905191459445
+      al hajj_19: 7001321855256089437
+      al hajj_2: -6880317560140461774
+      al hajj_20: 7276637619369477179
+      al hajj_21: -192530891707121980
+      al hajj_22: 5840868716814284643
+      al hajj_23: -6248966340092489851
+      al hajj_24: -1198856444824186967
+      al hajj_25: 6834914356704970164
+      al hajj_26: 8891355050598285785
+      al hajj_27: 2756463816623006845
+      al hajj_28: -658422878238579379
+      al hajj_29: -7669498309541844641
+      al hajj_3: 1078416849474311694
+      al hajj_30: -7836558676410422417
+      al hajj_31: 2710456849830869581
+      al hajj_32: 4658765698088689377
+      al hajj_33: 8998618952737118331
+      al hajj_34: -7978208940477443657
+      al hajj_35: -285957691022171268
+      al hajj_4: 4833947065373983082
+      al hajj_5: -4011270576484875532
+      al hajj_6: 3043504994061023880
+      al hajj_7: -8222537778013604358
+      al hajj_8: -5263274321592067988
+      al hajj_9: -3331688420113949586
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

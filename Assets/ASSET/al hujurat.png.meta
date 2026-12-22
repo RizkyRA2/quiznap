@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: edc3c4d3ff9f0d04caa13ddc872f0801
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1633764157413723227
+    second: al hujurat_0
+  - first:
+      213: -6344837724134179383
+    second: al hujurat_1
+  - first:
+      213: 7132886759567298115
+    second: al hujurat_2
+  - first:
+      213: 6259907740706602607
+    second: al hujurat_3
+  - first:
+      213: -7217757971293744050
+    second: al hujurat_4
+  - first:
+      213: 2094442831234812103
+    second: al hujurat_5
+  - first:
+      213: 2279674768776166309
+    second: al hujurat_6
+  - first:
+      213: -2933503006283227284
+    second: al hujurat_7
+  - first:
+      213: 3838777252782997707
+    second: al hujurat_8
+  - first:
+      213: 4089376361376935540
+    second: al hujurat_9
+  - first:
+      213: 2127800306969925086
+    second: al hujurat_10
+  - first:
+      213: -3279227492809105701
+    second: al hujurat_11
+  - first:
+      213: -1998520757120479699
+    second: al hujurat_12
+  - first:
+      213: -1952078006251519735
+    second: al hujurat_13
+  - first:
+      213: -3211651994852391131
+    second: al hujurat_14
+  - first:
+      213: -1604551262532195073
+    second: al hujurat_15
+  - first:
+      213: 4575470866015738092
+    second: al hujurat_16
+  - first:
+      213: -7123723179367670344
+    second: al hujurat_17
+  - first:
+      213: 1497098139996437148
+    second: al hujurat_18
+  - first:
+      213: -5413739224354957342
+    second: al hujurat_19
+  - first:
+      213: -1686989999529072745
+    second: al hujurat_20
+  - first:
+      213: 5301201336694617035
+    second: al hujurat_21
+  - first:
+      213: 1205001442269728491
+    second: al hujurat_22
+  - first:
+      213: -1517355083297156485
+    second: al hujurat_23
+  - first:
+      213: -4756015041169677153
+    second: al hujurat_24
+  - first:
+      213: -4276786508027351671
+    second: al hujurat_25
+  - first:
+      213: 7426087807126099142
+    second: al hujurat_26
+  - first:
+      213: -9028004668509025726
+    second: al hujurat_27
+  - first:
+      213: -2881353090926698859
+    second: al hujurat_28
+  - first:
+      213: 4090949845558529204
+    second: al hujurat_29
+  - first:
+      213: 6807910080838505510
+    second: al hujurat_30
+  - first:
+      213: -2260313598390489252
+    second: al hujurat_31
+  - first:
+      213: -7240533214101715119
+    second: al hujurat_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: al hujurat_0
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 778
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c096958db4ca610800000000000000
+      internalID: 1633764157413723227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_1
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 750
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdfb7fc4bb92f7a0800000000000000
+      internalID: -6344837724134179383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_2
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 767
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e881757ba1df260800000000000000
+      internalID: 7132886759567298115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_3
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 791
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ef88b7ce8afd650800000000000000
+      internalID: 6259907740706602607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_4
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 535
+        width: 173
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44da4ecd5f55db90800000000000000
+      internalID: -7217757971293744050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_5
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 702
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c84d1e78a4f01d10800000000000000
+      internalID: 2094442831234812103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_6
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 612
+        width: 191
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abf25cbf1803af10800000000000000
+      internalID: 2279674768776166309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_7
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 716
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f92f2ee8a1a47d0800000000000000
+      internalID: -2933503006283227284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_8
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 737
+        width: 55
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc00bfb9293164530800000000000000
+      internalID: 3838777252782997707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_9
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 707
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e60cc522260c830800000000000000
+      internalID: 4089376361376935540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 612
+        width: 89
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5d8e90b17778d10800000000000000
+      internalID: 2127800306969925086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_11
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 729
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde1b6928f7dd72d0800000000000000
+      internalID: -3279227492809105701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_12
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 720
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ec693c5f3d344e0800000000000000
+      internalID: -1998520757120479699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_13
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 713
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90186875563d8e4e0800000000000000
+      internalID: -1952078006251519735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_14
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 511
+        width: 224
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52706a8d68bed63d0800000000000000
+      internalID: -3211651994852391131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_15
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 612
+        width: 374
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc2dd4c02d7bb9e0800000000000000
+      internalID: -1604551262532195073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_16
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 735
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce85401c2865f7f30800000000000000
+      internalID: 4575470866015738092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_17
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 707
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdd29fe283732d90800000000000000
+      internalID: -7123723179367670344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_18
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 550
+        width: 97
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ab26c83d2c6c410800000000000000
+      internalID: 1497098139996437148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_19
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 545
+        width: 313
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e759b1dbd88ed4b0800000000000000
+      internalID: -5413739224354957342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_20
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 683
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797ee62988b9698e0800000000000000
+      internalID: -1686989999529072745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_21
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 550
+        width: 98
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3328c5786a19940800000000000000
+      internalID: 5301201336694617035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_22
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 571
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee02586d6609b010800000000000000
+      internalID: 1205001442269728491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_23
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 571
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7290fd479541fae0800000000000000
+      internalID: -1517355083297156485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_24
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 583
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94aaacb48d3ffdb0800000000000000
+      internalID: -4756015041169677153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_25
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 453
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98da8d0945dc5a4c0800000000000000
+      internalID: -4276786508027351671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_26
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 291
+        width: 244
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c45c96f383ce0760800000000000000
+      internalID: 7426087807126099142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_27
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 297
+        width: 28
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a83fe169516b280800000000000000
+      internalID: -9028004668509025726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_28
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 416
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e17de31a06308d0800000000000000
+      internalID: -2881353090926698859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_29
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 387
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc8472b539f5c830800000000000000
+      internalID: 4090949845558529204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_30
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 224
+        width: 173
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6241e2f062e8a7e50800000000000000
+      internalID: 6807910080838505510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_31
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 227
+        width: 85
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f23f602c0c1a0e0800000000000000
+      internalID: -2260313598390489252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al hujurat_32
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 231
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157cc0d5765748b90800000000000000
+      internalID: -7240533214101715119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      al hujurat_0: 1633764157413723227
+      al hujurat_1: -6344837724134179383
+      al hujurat_10: 2127800306969925086
+      al hujurat_11: -3279227492809105701
+      al hujurat_12: -1998520757120479699
+      al hujurat_13: -1952078006251519735
+      al hujurat_14: -3211651994852391131
+      al hujurat_15: -1604551262532195073
+      al hujurat_16: 4575470866015738092
+      al hujurat_17: -7123723179367670344
+      al hujurat_18: 1497098139996437148
+      al hujurat_19: -5413739224354957342
+      al hujurat_2: 7132886759567298115
+      al hujurat_20: -1686989999529072745
+      al hujurat_21: 5301201336694617035
+      al hujurat_22: 1205001442269728491
+      al hujurat_23: -1517355083297156485
+      al hujurat_24: -4756015041169677153
+      al hujurat_25: -4276786508027351671
+      al hujurat_26: 7426087807126099142
+      al hujurat_27: -9028004668509025726
+      al hujurat_28: -2881353090926698859
+      al hujurat_29: 4090949845558529204
+      al hujurat_3: 6259907740706602607
+      al hujurat_30: 6807910080838505510
+      al hujurat_31: -2260313598390489252
+      al hujurat_32: -7240533214101715119
+      al hujurat_4: -7217757971293744050
+      al hujurat_5: 2094442831234812103
+      al hujurat_6: 2279674768776166309
+      al hujurat_7: -2933503006283227284
+      al hujurat_8: 3838777252782997707
+      al hujurat_9: 4089376361376935540
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1404 @@
+fileFormatVersion: 2
+guid: 37235208bab906a4792696c8493802c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3823230925341019776
+    second: al ankabut_0
+  - first:
+      213: 7251701594521349970
+    second: al ankabut_1
+  - first:
+      213: 8875623191707419439
+    second: al ankabut_2
+  - first:
+      213: -4276754687716602842
+    second: al ankabut_3
+  - first:
+      213: 528243377885748822
+    second: al ankabut_4
+  - first:
+      213: 2409562531078283196
+    second: al ankabut_5
+  - first:
+      213: 8893677094462901191
+    second: al ankabut_6
+  - first:
+      213: -8140363028360264762
+    second: al ankabut_7
+  - first:
+      213: 7579219431725246192
+    second: al ankabut_8
+  - first:
+      213: -1300035171995019651
+    second: al ankabut_9
+  - first:
+      213: 2628337467826284025
+    second: al ankabut_10
+  - first:
+      213: 4586144213312813909
+    second: al ankabut_11
+  - first:
+      213: 8335961970715107196
+    second: al ankabut_12
+  - first:
+      213: -6527976104876849903
+    second: al ankabut_13
+  - first:
+      213: -5664886721130625958
+    second: al ankabut_14
+  - first:
+      213: -2443288952115899392
+    second: al ankabut_15
+  - first:
+      213: -1490158993802569064
+    second: al ankabut_16
+  - first:
+      213: -1910216599110050643
+    second: al ankabut_17
+  - first:
+      213: -45867858556825923
+    second: al ankabut_18
+  - first:
+      213: 2790638254243049963
+    second: al ankabut_19
+  - first:
+      213: -3204829236417552950
+    second: al ankabut_20
+  - first:
+      213: -1664067468686966468
+    second: al ankabut_21
+  - first:
+      213: 7647440631573093892
+    second: al ankabut_22
+  - first:
+      213: 907535868763341323
+    second: al ankabut_23
+  - first:
+      213: 8115758287886910794
+    second: al ankabut_24
+  - first:
+      213: -2649654188477159709
+    second: al ankabut_25
+  - first:
+      213: -7653314388702564225
+    second: al ankabut_26
+  - first:
+      213: -8246528806923548204
+    second: al ankabut_27
+  - first:
+      213: 465613847922332896
+    second: al ankabut_28
+  - first:
+      213: 3077301902675705655
+    second: al ankabut_29
+  - first:
+      213: -5829562157450176514
+    second: al ankabut_30
+  - first:
+      213: -7618698558585533230
+    second: al ankabut_31
+  - first:
+      213: -4991103512688311917
+    second: al ankabut_32
+  - first:
+      213: -7482314402879076188
+    second: al ankabut_33
+  - first:
+      213: -8709247857579996033
+    second: al ankabut_34
+  - first:
+      213: 9116143659935412271
+    second: al ankabut_35
+  - first:
+      213: 3141185841978699998
+    second: al ankabut_36
+  - first:
+      213: 689939483149676346
+    second: al ankabut_37
+  - first:
+      213: -4409319402871797486
+    second: al ankabut_38
+  - first:
+      213: -6334799843326872496
+    second: al ankabut_39
+  - first:
+      213: -1405111321399216943
+    second: al ankabut_40
+  - first:
+      213: 528753696031760256
+    second: al ankabut_41
+  - first:
+      213: -1896190938415059623
+    second: al ankabut_42
+  - first:
+      213: -8609094459788989822
+    second: al ankabut_43
+  - first:
+      213: -5719859046076101255
+    second: al ankabut_44
+  - first:
+      213: -2114403014457011675
+    second: al ankabut_45
+  - first:
+      213: -893950945685456644
+    second: al ankabut_46
+  - first:
+      213: -2703247554848089298
+    second: al ankabut_47
+  - first:
+      213: -3421483855301285439
+    second: al ankabut_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: al ankabut_0
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 770
+        width: 51
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081b2c0dab721fac0800000000000000
+      internalID: -3823230925341019776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 802
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f2496dd2833a460800000000000000
+      internalID: 7251701594521349970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_2
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 791
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2380fd844c8c2b70800000000000000
+      internalID: 8875623191707419439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_3
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 793
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c4a2f454ae5a4c0800000000000000
+      internalID: -4276754687716602842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_4
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 782
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e15ddad82b45700800000000000000
+      internalID: 528243377885748822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_5
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 791
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf13090b5c707120800000000000000
+      internalID: 2409562531078283196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_6
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 765
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb4d7a5230bc6b70800000000000000
+      internalID: 8893677094462901191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_7
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 599
+        width: 112
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c30dd784fe970f80800000000000000
+      internalID: -8140363028360264762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_8
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 608
+        width: 276
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6a8beaaebce2960800000000000000
+      internalID: 7579219431725246192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_9
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 531
+        width: 227
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7619b126e855fde0800000000000000
+      internalID: -1300035171995019651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_10
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 735
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5a2af500bb97420800000000000000
+      internalID: 2628337467826284025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_11
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 745
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b39331dd145af30800000000000000
+      internalID: 4586144213312813909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_12
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 541
+        width: 146
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f93ad1f394fa370800000000000000
+      internalID: 8335961970715107196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_13
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 734
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115c39eb158f765a0800000000000000
+      internalID: -6527976104876849903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_14
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 749
+        width: 55
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a548e2e7a874261b0800000000000000
+      internalID: -5664886721130625958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_15
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 599
+        width: 112
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004de75a4a1b71ed0800000000000000
+      internalID: -2443288952115899392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_16
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 614
+        width: 28
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a5b835a44e15be0800000000000000
+      internalID: -1490158993802569064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_17
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 605
+        width: 178
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac9df5bf1c8d75e0800000000000000
+      internalID: -1910216599110050643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_18
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 614
+        width: 28
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbecc18fc6b0d5ff0800000000000000
+      internalID: -45867858556825923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_19
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 614
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1f5c0f4b65ab620800000000000000
+      internalID: 2790638254243049963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_20
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 614
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd9b851ac82683d0800000000000000
+      internalID: -3204829236417552950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_21
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 606
+        width: 79
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3141ae247b08e8e0800000000000000
+      internalID: -1664067468686966468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_22
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 608
+        width: 167
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e9dcd8cba212a60800000000000000
+      internalID: 7647440631573093892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_23
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 703
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0280967017389c00800000000000000
+      internalID: 907535868763341323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_24
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 555
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a458e68e927f0a070800000000000000
+      internalID: 8115758287886910794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_25
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 561
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e66136dd898a3bd0800000000000000
+      internalID: -2649654188477159709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_26
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 543
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f707ffacc17f9c590800000000000000
+      internalID: -7653314388702564225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_27
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 542
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9cb49fdb17e8d80800000000000000
+      internalID: -8246528806923548204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_28
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 572
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4d9e7e351367600800000000000000
+      internalID: 465613847922332896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_29
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 546
+        width: 98
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f7e97b6c5c4ba20800000000000000
+      internalID: 3077301902675705655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_30
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 517
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef75f19aa1c391fa0800000000000000
+      internalID: -5829562157450176514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_31
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 515
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc8abcc602f44690800000000000000
+      internalID: -7618698558585533230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_32
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 504
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39142099cc90cbab0800000000000000
+      internalID: -4991103512688311917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_33
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 472
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a88a9e81ba792890800000000000000
+      internalID: -7482314402879076188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_34
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 477
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ccc149739822780800000000000000
+      internalID: -8709247857579996033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_35
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 386
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2031ebfb5c038e70800000000000000
+      internalID: 9116143659935412271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_36
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 405
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed070ac61ebb79b20800000000000000
+      internalID: 3141185841978699998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_37
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 429
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f27a1fd48239900800000000000000
+      internalID: 689939483149676346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_38
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 298
+        width: 28
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219c69a5d53fec2c0800000000000000
+      internalID: -4409319402871797486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_39
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 221
+        width: 198
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0543d4f0b154618a0800000000000000
+      internalID: -6334799843326872496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_40
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 292
+        width: 89
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4be12a2ba008ce0800000000000000
+      internalID: -1405111321399216943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_41
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 221
+        width: 402
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fd5a16fa2865700800000000000000
+      internalID: 528753696031760256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_42
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 378
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95da47153606fa5e0800000000000000
+      internalID: -1896190938415059623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_43
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 220
+        width: 225
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a6e76a33a568880800000000000000
+      internalID: -8609094459788989822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_44
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 251
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d4451b08afe90b0800000000000000
+      internalID: -5719859046076101255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_45
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 191
+        width: 50
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522564339a128a2e0800000000000000
+      internalID: -2114403014457011675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_46
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 191
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf83bcbe95c0893f0800000000000000
+      internalID: -893950945685456644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_47
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 167
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b1659dba22c7ad0800000000000000
+      internalID: -2703247554848089298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al ankabut_48
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 198
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c96808bf827480d0800000000000000
+      internalID: -3421483855301285439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      al ankabut_0: -3823230925341019776
+      al ankabut_1: 7251701594521349970
+      al ankabut_10: 2628337467826284025
+      al ankabut_11: 4586144213312813909
+      al ankabut_12: 8335961970715107196
+      al ankabut_13: -6527976104876849903
+      al ankabut_14: -5664886721130625958
+      al ankabut_15: -2443288952115899392
+      al ankabut_16: -1490158993802569064
+      al ankabut_17: -1910216599110050643
+      al ankabut_18: -45867858556825923
+      al ankabut_19: 2790638254243049963
+      al ankabut_2: 8875623191707419439
+      al ankabut_20: -3204829236417552950
+      al ankabut_21: -1664067468686966468
+      al ankabut_22: 7647440631573093892
+      al ankabut_23: 907535868763341323
+      al ankabut_24: 8115758287886910794
+      al ankabut_25: -2649654188477159709
+      al ankabut_26: -7653314388702564225
+      al ankabut_27: -8246528806923548204
+      al ankabut_28: 465613847922332896
+      al ankabut_29: 3077301902675705655
+      al ankabut_3: -4276754687716602842
+      al ankabut_30: -5829562157450176514
+      al ankabut_31: -7618698558585533230
+      al ankabut_32: -4991103512688311917
+      al ankabut_33: -7482314402879076188
+      al ankabut_34: -8709247857579996033
+      al ankabut_35: 9116143659935412271
+      al ankabut_36: 3141185841978699998
+      al ankabut_37: 689939483149676346
+      al ankabut_38: -4409319402871797486
+      al ankabut_39: -6334799843326872496
+      al ankabut_4: 528243377885748822
+      al ankabut_40: -1405111321399216943
+      al ankabut_41: 528753696031760256
+      al ankabut_42: -1896190938415059623
+      al ankabut_43: -8609094459788989822
+      al ankabut_44: -5719859046076101255
+      al ankabut_45: -2114403014457011675
+      al ankabut_46: -893950945685456644
+      al ankabut_47: -2703247554848089298
+      al ankabut_48: -3421483855301285439
+      al ankabut_5: 2409562531078283196
+      al ankabut_6: 8893677094462901191
+      al ankabut_7: -8140363028360264762
+      al ankabut_8: 7579219431725246192
+      al ankabut_9: -1300035171995019651
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

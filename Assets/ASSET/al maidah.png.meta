@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: d71f2be71dcad1043a45787af9e2368d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1758432109532814297
+    second: al maidah_0
+  - first:
+      213: -9198032915095394224
+    second: al maidah_1
+  - first:
+      213: 2983504424906490719
+    second: al maidah_2
+  - first:
+      213: 6420644181375559322
+    second: al maidah_3
+  - first:
+      213: 4132226659566610786
+    second: al maidah_4
+  - first:
+      213: 7918273142613949772
+    second: al maidah_5
+  - first:
+      213: 1065341978299066460
+    second: al maidah_6
+  - first:
+      213: 6952646379679531096
+    second: al maidah_7
+  - first:
+      213: 7889917571684440870
+    second: al maidah_8
+  - first:
+      213: -1509937266074150791
+    second: al maidah_9
+  - first:
+      213: 2310398668908845792
+    second: al maidah_10
+  - first:
+      213: -8799561277160263634
+    second: al maidah_11
+  - first:
+      213: 5645343781263031230
+    second: al maidah_12
+  - first:
+      213: 1719648549857095915
+    second: al maidah_13
+  - first:
+      213: 5975653220799066435
+    second: al maidah_14
+  - first:
+      213: -6255675124360841436
+    second: al maidah_15
+  - first:
+      213: -5322024313917252758
+    second: al maidah_16
+  - first:
+      213: -6992482825757054662
+    second: al maidah_17
+  - first:
+      213: -6186159393296754364
+    second: al maidah_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: al maidah_0
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 533
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724e7ad105bc897e0800000000000000
+      internalID: -1758432109532814297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_1
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 499
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05863670cc50a5080800000000000000
+      internalID: -9198032915095394224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_2
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 508
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f538b589779876920800000000000000
+      internalID: 2983504424906490719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_3
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 332
+        width: 31
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96a11c6dd5ba1950800000000000000
+      internalID: 6420644181375559322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_4
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 250
+        width: 306
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269edded04e985930800000000000000
+      internalID: 4132226659566610786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_5
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 463
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d350c687b53ed60800000000000000
+      internalID: 7918273142613949772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_6
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 476
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58e3d482ead8ce00800000000000000
+      internalID: 1065341978299066460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_7
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 332
+        width: 31
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85044bdab03cc7060800000000000000
+      internalID: 6952646379679531096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_8
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 332
+        width: 30
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b1d579a3e9e7d60800000000000000
+      internalID: 7889917571684440870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_9
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 451
+        width: 61
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97896867e00ab0be0800000000000000
+      internalID: -1509937266074150791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_10
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 460
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ead8dd295f201020800000000000000
+      internalID: 2310398668908845792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_11
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 451
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e207497f3ada1e580800000000000000
+      internalID: -8799561277160263634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_12
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 326
+        width: 128
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbb42d324a485e40800000000000000
+      internalID: 5645343781263031230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_13
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 466
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be07fb8be3b6dd710800000000000000
+      internalID: 1719648549857095915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_14
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 323
+        width: 199
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341b5a6a1f8cde250800000000000000
+      internalID: 5975653220799066435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_15
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 419
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427793e4e906f29a0800000000000000
+      internalID: -6255675124360841436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_16
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 251
+        width: 476
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b58f2751f5426b0800000000000000
+      internalID: -5322024313917252758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_17
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 247
+        width: 54
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a392bb0fae5b5fe90800000000000000
+      internalID: -6992482825757054662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al maidah_18
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 231
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449d996bec8562aa0800000000000000
+      internalID: -6186159393296754364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      al maidah_0: -1758432109532814297
+      al maidah_1: -9198032915095394224
+      al maidah_10: 2310398668908845792
+      al maidah_11: -8799561277160263634
+      al maidah_12: 5645343781263031230
+      al maidah_13: 1719648549857095915
+      al maidah_14: 5975653220799066435
+      al maidah_15: -6255675124360841436
+      al maidah_16: -5322024313917252758
+      al maidah_17: -6992482825757054662
+      al maidah_18: -6186159393296754364
+      al maidah_2: 2983504424906490719
+      al maidah_3: 6420644181375559322
+      al maidah_4: 4132226659566610786
+      al maidah_5: 7918273142613949772
+      al maidah_6: 1065341978299066460
+      al maidah_7: 6952646379679531096
+      al maidah_8: 7889917571684440870
+      al maidah_9: -1509937266074150791
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

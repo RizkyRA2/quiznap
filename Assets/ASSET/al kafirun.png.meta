@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 8d742278348772343a1d5126c6c721cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1023503595515064593
+    second: al kafirun_0
+  - first:
+      213: 3188310084089339446
+    second: al kafirun_1
+  - first:
+      213: -3578604998858508027
+    second: al kafirun_2
+  - first:
+      213: 6684013648911388730
+    second: al kafirun_3
+  - first:
+      213: -3541516023653957731
+    second: al kafirun_4
+  - first:
+      213: -8378178311531759631
+    second: al kafirun_5
+  - first:
+      213: -4796464568946144420
+    second: al kafirun_6
+  - first:
+      213: -2610895290614948462
+    second: al kafirun_7
+  - first:
+      213: -2552575351350446451
+    second: al kafirun_8
+  - first:
+      213: 2574740120893595437
+    second: al kafirun_9
+  - first:
+      213: -645284324214868557
+    second: al kafirun_10
+  - first:
+      213: 9195867385455782824
+    second: al kafirun_11
+  - first:
+      213: 7083571016985194435
+    second: al kafirun_12
+  - first:
+      213: -1683497947260392243
+    second: al kafirun_13
+  - first:
+      213: -1448091288347594326
+    second: al kafirun_14
+  - first:
+      213: -8990080958934275780
+    second: al kafirun_15
+  - first:
+      213: 5462956988704770987
+    second: al kafirun_16
+  - first:
+      213: -2796093837236542584
+    second: al kafirun_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: al kafirun_0
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 194
+        width: 337
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee4df217e8cbc1f0800000000000000
+      internalID: -1023503595515064593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_1
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 463
+        width: 49
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ed0fb01272f3c20800000000000000
+      internalID: 3188310084089339446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_2
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 194
+        width: 278
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509f99bb6bd365ec0800000000000000
+      internalID: -3578604998858508027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_3
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 463
+        width: 49
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30d931100362cc50800000000000000
+      internalID: 6684013648911388730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_4
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 473
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f70c3b0f10adec0800000000000000
+      internalID: -3541516023653957731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_5
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 295
+        width: 81
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f77444173bbabb80800000000000000
+      internalID: -8378178311531759631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_6
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 236
+        width: 134
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bc73623e88f6db0800000000000000
+      internalID: -4796464568946144420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_7
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 393
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29dd729f09c34cbd0800000000000000
+      internalID: -2610895290614948462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_8
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 295
+        width: 81
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86b658fd3e639cd0800000000000000
+      internalID: -2552575351350446451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_9
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 224
+        width: 170
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f1fc69f705bb320800000000000000
+      internalID: 2574740120893595437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_10
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 251
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b57b04735d7b07f0800000000000000
+      internalID: -645284324214868557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_11
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 229
+        width: 50
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab21bf4aa84e9f70800000000000000
+      internalID: 9195867385455782824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_12
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 233
+        width: 100
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfa7a04f46ed4260800000000000000
+      internalID: 7083571016985194435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_13
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 252
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcce179598303a8e0800000000000000
+      internalID: -1683497947260392243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_14
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 229
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa134b345a857ebe0800000000000000
+      internalID: -1448091288347594326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_15
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 171
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3928b4dff0dc3380800000000000000
+      internalID: -8990080958934275780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_16
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 197
+        width: 56
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab4cfeef6250db40800000000000000
+      internalID: 5462956988704770987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al kafirun_17
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 178
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8836bd828774239d0800000000000000
+      internalID: -2796093837236542584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      al kafirun_0: -1023503595515064593
+      al kafirun_1: 3188310084089339446
+      al kafirun_10: -645284324214868557
+      al kafirun_11: 9195867385455782824
+      al kafirun_12: 7083571016985194435
+      al kafirun_13: -1683497947260392243
+      al kafirun_14: -1448091288347594326
+      al kafirun_15: -8990080958934275780
+      al kafirun_16: 5462956988704770987
+      al kafirun_17: -2796093837236542584
+      al kafirun_2: -3578604998858508027
+      al kafirun_3: 6684013648911388730
+      al kafirun_4: -3541516023653957731
+      al kafirun_5: -8378178311531759631
+      al kafirun_6: -4796464568946144420
+      al kafirun_7: -2610895290614948462
+      al kafirun_8: -2552575351350446451
+      al kafirun_9: 2574740120893595437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

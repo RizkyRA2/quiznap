@@ -1,0 +1,4 @@
+repository "quiznap/quiznap@18967548911543@cloud"
+  path "/"
+    br "/main"
+    co "/main"

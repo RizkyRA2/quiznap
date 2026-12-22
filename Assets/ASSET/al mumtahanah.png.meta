@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: 0259e0e694e3e5d46995d06026d754c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6988806889563139475
+    second: al mumtahanah_0
+  - first:
+      213: -6914087924802844276
+    second: al mumtahanah_1
+  - first:
+      213: 12960528210105269
+    second: al mumtahanah_2
+  - first:
+      213: -1080688219470880521
+    second: al mumtahanah_3
+  - first:
+      213: 7298429626201982451
+    second: al mumtahanah_4
+  - first:
+      213: -5002741914814696424
+    second: al mumtahanah_5
+  - first:
+      213: 8981487969162624625
+    second: al mumtahanah_6
+  - first:
+      213: -7746629672882848896
+    second: al mumtahanah_7
+  - first:
+      213: -627278430915849563
+    second: al mumtahanah_8
+  - first:
+      213: -7114138189702736692
+    second: al mumtahanah_9
+  - first:
+      213: -3578271194862688313
+    second: al mumtahanah_10
+  - first:
+      213: -1164907803931020933
+    second: al mumtahanah_11
+  - first:
+      213: 2503965859963270891
+    second: al mumtahanah_12
+  - first:
+      213: 4915212551615742563
+    second: al mumtahanah_13
+  - first:
+      213: 1198921887903479728
+    second: al mumtahanah_14
+  - first:
+      213: -3678716535130471479
+    second: al mumtahanah_15
+  - first:
+      213: 5981616282551881349
+    second: al mumtahanah_16
+  - first:
+      213: 869743016214366839
+    second: al mumtahanah_17
+  - first:
+      213: 462294565807545534
+    second: al mumtahanah_18
+  - first:
+      213: 2883981188635679933
+    second: al mumtahanah_19
+  - first:
+      213: 3369230630221358497
+    second: al mumtahanah_20
+  - first:
+      213: 4157940481739219983
+    second: al mumtahanah_21
+  - first:
+      213: 1637658830039126644
+    second: al mumtahanah_22
+  - first:
+      213: -3604739929979936974
+    second: al mumtahanah_23
+  - first:
+      213: -7095135758721010193
+    second: al mumtahanah_24
+  - first:
+      213: -7708965281508667137
+    second: al mumtahanah_25
+  - first:
+      213: -3551412983453824566
+    second: al mumtahanah_26
+  - first:
+      213: 7402311833390407788
+    second: al mumtahanah_27
+  - first:
+      213: 5875664886392626201
+    second: al mumtahanah_28
+  - first:
+      213: -4050128486996124902
+    second: al mumtahanah_29
+  - first:
+      213: 4153906188847848897
+    second: al mumtahanah_30
+  - first:
+      213: 8927039423734939944
+    second: al mumtahanah_31
+  - first:
+      213: 827648610734487223
+    second: al mumtahanah_32
+  - first:
+      213: -1654528003542771918
+    second: al mumtahanah_33
+  - first:
+      213: -6193660458663270507
+    second: al mumtahanah_34
+  - first:
+      213: -7552611231663688391
+    second: al mumtahanah_35
+  - first:
+      213: -9174358562195022492
+    second: al mumtahanah_36
+  - first:
+      213: -3307163430404475482
+    second: al mumtahanah_37
+  - first:
+      213: -8167491726411147110
+    second: al mumtahanah_38
+  - first:
+      213: 8656709912629357094
+    second: al mumtahanah_39
+  - first:
+      213: 975833130642798763
+    second: al mumtahanah_40
+  - first:
+      213: 2305392158247941033
+    second: al mumtahanah_41
+  - first:
+      213: 1300579233585195431
+    second: al mumtahanah_42
+  - first:
+      213: -4036403414741602260
+    second: al mumtahanah_43
+  - first:
+      213: -427312034030567321
+    second: al mumtahanah_44
+  - first:
+      213: 1509145821097184802
+    second: al mumtahanah_45
+  - first:
+      213: 1474082931208202542
+    second: al mumtahanah_46
+  - first:
+      213: 647190261787824319
+    second: al mumtahanah_47
+  - first:
+      213: 6140167145116438211
+    second: al mumtahanah_48
+  - first:
+      213: -5271512681754149215
+    second: al mumtahanah_49
+  - first:
+      213: 2995210964219710217
+    second: al mumtahanah_50
+  - first:
+      213: -5873522838016314849
+    second: al mumtahanah_51
+  - first:
+      213: 1412756954184504592
+    second: al mumtahanah_52
+  - first:
+      213: -8756373785215465481
+    second: al mumtahanah_53
+  - first:
+      213: 363348917043870235
+    second: al mumtahanah_54
+  - first:
+      213: 8767792045995017231
+    second: al mumtahanah_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: al mumtahanah_0
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 717
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6259c78925c20f90800000000000000
+      internalID: -6988806889563139475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_1
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 720
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c890f403aa93c00a0800000000000000
+      internalID: -6914087924802844276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_2
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 749
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b39010288b0e2000800000000000000
+      internalID: 12960528210105269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_3
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 737
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f02d754acf9001f0800000000000000
+      internalID: -1080688219470880521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_4
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 732
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5c4f7831b394560800000000000000
+      internalID: 7298429626201982451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_5
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 727
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8143380fbb0b29ab0800000000000000
+      internalID: -5002741914814696424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_6
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 702
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ef164d8b7a4ac70800000000000000
+      internalID: 8981487969162624625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_7
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 697
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b315d1b517e7490800000000000000
+      internalID: -7746629672882848896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_8
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 723
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a21ffd27957b47f0800000000000000
+      internalID: -627278430915849563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_9
+      rect:
+        serializedVersion: 2
+        x: 2349
+        y: 746
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc45abf3201854d90800000000000000
+      internalID: -7114138189702736692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_10
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 675
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c762388e4d675ec0800000000000000
+      internalID: -3578271194862688313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 688
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b717c96368a65dfe0800000000000000
+      internalID: -1164907803931020933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_12
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 588
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6f0dcdeafdfb220800000000000000
+      internalID: 2503965859963270891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 677
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362099616c7563440800000000000000
+      internalID: 4915212551615742563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_14
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 584
+        width: 25
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b77de9da1d63a010800000000000000
+      internalID: 1198921887903479728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_15
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 488
+        width: 264
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3413e4dc292fcc0800000000000000
+      internalID: -3678716535130471479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_16
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 584
+        width: 25
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e82382158f20350800000000000000
+      internalID: 5981616282551881349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_17
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 584
+        width: 25
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a85574aa2f11c00800000000000000
+      internalID: 869743016214366839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_18
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 519
+        width: 472
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc5d8055766a6600800000000000000
+      internalID: 462294565807545534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_19
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 667
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcd98f6c95f50820800000000000000
+      internalID: 2883981188635679933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_20
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 685
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5a5b04869e1ce20800000000000000
+      internalID: 3369230630221358497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_21
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 664
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f046843a6d8f3b930800000000000000
+      internalID: 4157940481739219983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_22
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 682
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47293cb77022ab610800000000000000
+      internalID: 1637658830039126644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_23
+      rect:
+        serializedVersion: 2
+        x: 2131
+        y: 702
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f11e5e12469fdc0800000000000000
+      internalID: -3604739929979936974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_24
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 677
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5334c7e93098d90800000000000000
+      internalID: -7095135758721010193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_25
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 703
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff05bd99be0440590800000000000000
+      internalID: -7708965281508667137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_26
+      rect:
+        serializedVersion: 2
+        x: 2361
+        y: 584
+        width: 25
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9468e25b8d6bec0800000000000000
+      internalID: -3551412983453824566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_27
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 576
+        width: 132
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60e7e1b46b4ab660800000000000000
+      internalID: 7402311833390407788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_28
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 572
+        width: 94
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c1ba4651e8a8150800000000000000
+      internalID: 5875664886392626201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_29
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 655
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bd7ed799d0bc7c0800000000000000
+      internalID: -4050128486996124902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_30
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 665
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd9290aba3a5a930800000000000000
+      internalID: 4153906188847848897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_31
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 488
+        width: 178
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82101a3fe0733eb70800000000000000
+      internalID: 8927039423734939944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_32
+      rect:
+        serializedVersion: 2
+        x: 2133
+        y: 655
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6bca1c6066c7b00800000000000000
+      internalID: 827648610734487223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_33
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 572
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23795edfb8fe909e0800000000000000
+      internalID: -1654528003542771918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_34
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 531
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5972ef5d0a2bb0aa0800000000000000
+      internalID: -6193660458663270507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_35
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 563
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9357f0aa91cbf2790800000000000000
+      internalID: -7552611231663688391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_36
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 531
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d5d4ade712ea080800000000000000
+      internalID: -9174358562195022492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_37
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 523
+        width: 88
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a53494d1689a12d0800000000000000
+      internalID: -3307163430404475482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_38
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 523
+        width: 89
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98525d4c8d37ae80800000000000000
+      internalID: -8167491726411147110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_39
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 518
+        width: 167
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a20e1eccfc22870800000000000000
+      internalID: 8656709912629357094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_40
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 497
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba87508ef0bda8d00800000000000000
+      internalID: 975833130642798763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_41
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 497
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3f65414f56eff10800000000000000
+      internalID: 2305392158247941033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_42
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 410
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a968141ce59c0210800000000000000
+      internalID: 1300579233585195431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_43
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 428
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c203726ea70dbf7c0800000000000000
+      internalID: -4036403414741602260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_44
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 384
+        width: 45
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760cb5318f1e11af0800000000000000
+      internalID: -427312034030567321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_45
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 401
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e43c4e02091f410800000000000000
+      internalID: 1509145821097184802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_46
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 223
+        width: 597
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29a12cad9ef47410800000000000000
+      internalID: 1474082931208202542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_47
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 267
+        width: 25
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb094f73d184bf800800000000000000
+      internalID: 647190261787824319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_48
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 253
+        width: 278
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce803a8c71463550800000000000000
+      internalID: 6140167145116438211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_49
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 351
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aeb3174523d7d6b0800000000000000
+      internalID: -5271512681754149215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_50
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 243
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bcbada080219920800000000000000
+      internalID: 2995210964219710217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_51
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 208
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12b4eb191e0d7ea0800000000000000
+      internalID: -5873522838016314849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_52
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 208
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0155128f6fe1b9310800000000000000
+      internalID: 1412756954184504592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_53
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 204
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f780b38f6c1b7680800000000000000
+      internalID: -8756373785215465481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_54
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 210
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a3ce93aefda0500800000000000000
+      internalID: 363348917043870235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al mumtahanah_55
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 203
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04470e79647da970800000000000000
+      internalID: 8767792045995017231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      al mumtahanah_0: -6988806889563139475
+      al mumtahanah_1: -6914087924802844276
+      al mumtahanah_10: -3578271194862688313
+      al mumtahanah_11: -1164907803931020933
+      al mumtahanah_12: 2503965859963270891
+      al mumtahanah_13: 4915212551615742563
+      al mumtahanah_14: 1198921887903479728
+      al mumtahanah_15: -3678716535130471479
+      al mumtahanah_16: 5981616282551881349
+      al mumtahanah_17: 869743016214366839
+      al mumtahanah_18: 462294565807545534
+      al mumtahanah_19: 2883981188635679933
+      al mumtahanah_2: 12960528210105269
+      al mumtahanah_20: 3369230630221358497
+      al mumtahanah_21: 4157940481739219983
+      al mumtahanah_22: 1637658830039126644
+      al mumtahanah_23: -3604739929979936974
+      al mumtahanah_24: -7095135758721010193
+      al mumtahanah_25: -7708965281508667137
+      al mumtahanah_26: -3551412983453824566
+      al mumtahanah_27: 7402311833390407788
+      al mumtahanah_28: 5875664886392626201
+      al mumtahanah_29: -4050128486996124902
+      al mumtahanah_3: -1080688219470880521
+      al mumtahanah_30: 4153906188847848897
+      al mumtahanah_31: 8927039423734939944
+      al mumtahanah_32: 827648610734487223
+      al mumtahanah_33: -1654528003542771918
+      al mumtahanah_34: -6193660458663270507
+      al mumtahanah_35: -7552611231663688391
+      al mumtahanah_36: -9174358562195022492
+      al mumtahanah_37: -3307163430404475482
+      al mumtahanah_38: -8167491726411147110
+      al mumtahanah_39: 8656709912629357094
+      al mumtahanah_4: 7298429626201982451
+      al mumtahanah_40: 975833130642798763
+      al mumtahanah_41: 2305392158247941033
+      al mumtahanah_42: 1300579233585195431
+      al mumtahanah_43: -4036403414741602260
+      al mumtahanah_44: -427312034030567321
+      al mumtahanah_45: 1509145821097184802
+      al mumtahanah_46: 1474082931208202542
+      al mumtahanah_47: 647190261787824319
+      al mumtahanah_48: 6140167145116438211
+      al mumtahanah_49: -5271512681754149215
+      al mumtahanah_5: -5002741914814696424
+      al mumtahanah_50: 2995210964219710217
+      al mumtahanah_51: -5873522838016314849
+      al mumtahanah_52: 1412756954184504592
+      al mumtahanah_53: -8756373785215465481
+      al mumtahanah_54: 363348917043870235
+      al mumtahanah_55: 8767792045995017231
+      al mumtahanah_6: 8981487969162624625
+      al mumtahanah_7: -7746629672882848896
+      al mumtahanah_8: -627278430915849563
+      al mumtahanah_9: -7114138189702736692
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24f121ee89c4f284b9361bd2d2ad9031, type: 3}
+  m_Name: QuizData
+  m_EditorClassIdentifier: Assembly-CSharp::QuizData
+  quizTitle: Kuis Evaluasi Ayat-Ayat Toleransi Beragama
+  questions:
+  - question: Dalam QS. Al-Baqarah ayat 256, Allah menjelaskan bahwa tidak boleh
+      ada paksaan dalam beragama. Apa maksud ayat tersebut?
+    options:
+    - Setiap orang boleh memaksa temannya mengikuti agamanya
+    - Setiap orang berhak memilih keyakinannya tanpa dipaksa
+    - Semua orang harus mempunyai agama yang sama
+    - Kita tidak perlu menghormati agama lain
+    correctIndex: 1
+    explanation: 
+  - question: Raka memiliki teman yang berbeda agama. Saat temannya sedang beribadah,
+      sikap terbaik Raka adalah ...
+    options:
+    - Mengajak temannya mengobrol saat beribadah
+    - Menertawakan cara ibadah temannya
+    - Membiarkannya beribadah dengan tenang
+    - Memintanya mengikuti cara ibadah Raka
+    correctIndex: 2
+    explanation: 
+  - question: QS. Al-Kafirun ayat 6 berbunyi 'Lakum dinukum wa liya din'. Apa pesan
+      utama ayat tersebut?
+    options:
+    - Kita harus mengikuti semua ibadah agama lain
+    - Kita boleh mencampurkan ajaran semua agama
+    - Kita harus menjauhi setiap orang yang berbeda agama
+    - Kita tetap teguh pada agama sendiri sambil menghormati agama lain
+    correctIndex: 3
+    explanation: 
+  - question: Menurut QS. Al-Hujurat ayat 13, manusia diciptakan berbangsa-bangsa
+      dan bersuku-suku agar ...
+    options:
+    - Saling mengenal dan menghargai
+    - Saling menunjukkan kelompok yang paling hebat
+    - Hanya berteman dengan kelompok sendiri
+    - Saling bersaing untuk menguasai kelompok lain
+    correctIndex: 0
+    explanation: 
+  - question: Di media sosial, seseorang menghina tempat ibadah agama lain. Sikap
+      ini bertentangan dengan QS. Al-An'am ayat 108 karena ...
+    options:
+    - Setiap orang wajib menyetujui ajaran agama lain
+    - Setiap perdebatan tentang agama dilarang
+    - Kita dilarang menghina sesembahan agama lain
+    - Kita harus selalu mengikuti pendapat orang lain
+    correctIndex: 2
+    explanation: 
+  - question: QS. Al-Mumtahanah ayat 8 mengajarkan kita untuk bersikap bagaimana
+      kepada orang berbeda agama yang hidup damai dengan kita?
+    options:
+    - Menjaga jarak dan menghindari semua kerja sama
+    - Berbuat baik dan berlaku adil
+    - Membantu hanya jika mereka mengikuti agama kita
+    - Membedakan perlakuan berdasarkan agamanya
+    correctIndex: 1
+    explanation: 
+  - question: Saat berdiskusi tentang agama, Dini bertemu dengan teman yang berbeda
+      pendapat. Sesuai QS. An-Nahl ayat 125, Dini sebaiknya ...
+    options:
+    - Berbicara dengan bijak dan sopan
+    - Memotong pembicaraan agar menang
+    - Menaikkan suara supaya dipercaya
+    - Mengejek pendapat yang berbeda
+    correctIndex: 0
+    explanation: 
+  - question: Sekolah mengadakan kegiatan membersihkan lingkungan bersama siswa dari
+      berbagai agama. Kegiatan ini sesuai dengan pesan QS. Al-Ma'idah ayat 48 tentang
+      ...
+    options:
+    - Menghindari kerja sama dengan teman berbeda agama
+    - Membatasi kegiatan sosial sesuai agama masing-masing
+    - Menunjukkan kelompok yang paling berkuasa
+    - Berlomba-lomba dalam kebaikan
+    correctIndex: 3
+    explanation: 
+  - question: Dalam penafsiran Hamka dan Quraish Shihab, menghormati teman yang berbeda
+      agama berarti kita harus menganggap semua ajaran agama sama.
+    options:
+    - Benar
+    - Salah
+    correctIndex: 1
+    explanation: 
+  - question: QS. Al-Hajj ayat 40 menyebut beberapa jenis rumah ibadah. Ayat tersebut
+      dapat menjadi dasar pentingnya melindungi tempat ibadah dari tindakan perusakan.
+    options:
+    - Benar
+    - Salah
+    correctIndex: 0
+    explanation: 

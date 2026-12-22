@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 46ea3780ef3b55d4b983b108abe1f50a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1685304240053450530
+    second: toleransi elemen_0
+  - first:
+      213: -8407149101742912744
+    second: toleransi elemen_1
+  - first:
+      213: -7797064728132506826
+    second: toleransi elemen_2
+  - first:
+      213: 8432941986951950567
+    second: toleransi elemen_3
+  - first:
+      213: 3484453069796870815
+    second: toleransi elemen_4
+  - first:
+      213: -6246579828451273615
+    second: toleransi elemen_5
+  - first:
+      213: -5224918744559848959
+    second: toleransi elemen_6
+  - first:
+      213: 3311153383782143699
+    second: toleransi elemen_7
+  - first:
+      213: -5750567252982992219
+    second: toleransi elemen_8
+  - first:
+      213: 6056017566475505795
+    second: toleransi elemen_9
+  - first:
+      213: -4490573618271128029
+    second: toleransi elemen_10
+  - first:
+      213: -3256161674980923955
+    second: toleransi elemen_11
+  - first:
+      213: -5070724728378548174
+    second: toleransi elemen_12
+  - first:
+      213: 7703946309753902366
+    second: toleransi elemen_13
+  - first:
+      213: -679206221003478020
+    second: toleransi elemen_14
+  - first:
+      213: -8437635556557650899
+    second: toleransi elemen_15
+  - first:
+      213: -8269955779857439258
+    second: toleransi elemen_16
+  - first:
+      213: -5417659115023521910
+    second: toleransi elemen_17
+  - first:
+      213: -2572064511963839222
+    second: toleransi elemen_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: toleransi elemen_0
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1326
+        width: 845
+        height: 770
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8872909b89c98e0800000000000000
+      internalID: -1685304240053450530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_1
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 2093
+        width: 99
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b8ed85f6ec35b80800000000000000
+      internalID: -8407149101742912744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_2
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 1162
+        width: 1539
+        height: 919
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b2fecb0f24bc390800000000000000
+      internalID: -7797064728132506826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_3
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 2078
+        width: 91
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e07fb7be04d70570800000000000000
+      internalID: 8432941986951950567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_4
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 2073
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a03c50b934b5030800000000000000
+      internalID: 3484453069796870815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1171
+        width: 858
+        height: 740
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1749a08edb0bf49a0800000000000000
+      internalID: -6246579828451273615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_6
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1908
+        width: 40
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102fa3aa51c5d77b0800000000000000
+      internalID: -5224918744559848959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_7
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1908
+        width: 64
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6da25957493fd20800000000000000
+      internalID: 3311153383782143699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_8
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 1663
+        width: 16
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a274fc1d81e130b0800000000000000
+      internalID: -5750567252982992219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_9
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1637
+        width: 8
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3805c4bf3eb4b0450800000000000000
+      internalID: 6056017566475505795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_10
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1324
+        width: 34
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326753516174ea1c0800000000000000
+      internalID: -4490573618271128029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_11
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1319
+        width: 90
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5658f553acfc2d0800000000000000
+      internalID: -3256161674980923955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_12
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1324
+        width: 39
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2302533b9ba21a9b0800000000000000
+      internalID: -5070724728378548174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_13
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 2856
+        height: 1286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e151099f95ae9ea60800000000000000
+      internalID: 7703946309753902366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_14
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1248
+        width: 9
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb2ad36a89f296f0800000000000000
+      internalID: -679206221003478020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_15
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1221
+        width: 104
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d240d237a2f77ea80800000000000000
+      internalID: -8437635556557650899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_16
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 1280
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5a869c8073b3d80800000000000000
+      internalID: -8269955779857439258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_17
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 8
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87add62dbb90d4b0800000000000000
+      internalID: -5417659115023521910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toleransi elemen_18
+      rect:
+        serializedVersion: 2
+        x: 3017
+        y: 11
+        width: 8
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05c10924f03e4cd0800000000000000
+      internalID: -2572064511963839222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      toleransi elemen_0: -1685304240053450530
+      toleransi elemen_1: -8407149101742912744
+      toleransi elemen_10: -4490573618271128029
+      toleransi elemen_11: -3256161674980923955
+      toleransi elemen_12: -5070724728378548174
+      toleransi elemen_13: 7703946309753902366
+      toleransi elemen_14: -679206221003478020
+      toleransi elemen_15: -8437635556557650899
+      toleransi elemen_16: -8269955779857439258
+      toleransi elemen_17: -5417659115023521910
+      toleransi elemen_18: -2572064511963839222
+      toleransi elemen_2: -7797064728132506826
+      toleransi elemen_3: 8432941986951950567
+      toleransi elemen_4: 3484453069796870815
+      toleransi elemen_5: -6246579828451273615
+      toleransi elemen_6: -5224918744559848959
+      toleransi elemen_7: 3311153383782143699
+      toleransi elemen_8: -5750567252982992219
+      toleransi elemen_9: 6056017566475505795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

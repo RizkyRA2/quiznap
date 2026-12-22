@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: 135528a9bcf855f4ab9b9b68772abcc4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6005124391047129402
+    second: YUNUS_0
+  - first:
+      213: -4082071502210529644
+    second: YUNUS_1
+  - first:
+      213: 7015064909214338876
+    second: YUNUS_2
+  - first:
+      213: -3175782703001275653
+    second: YUNUS_3
+  - first:
+      213: -1522739607900554438
+    second: YUNUS_4
+  - first:
+      213: 4138881286711154352
+    second: YUNUS_5
+  - first:
+      213: -6435690896867606353
+    second: YUNUS_6
+  - first:
+      213: 2067088648463201240
+    second: YUNUS_7
+  - first:
+      213: -2060908597715378803
+    second: YUNUS_8
+  - first:
+      213: -6056783687894640408
+    second: YUNUS_9
+  - first:
+      213: 3486426639450233001
+    second: YUNUS_10
+  - first:
+      213: -712472085707190799
+    second: YUNUS_11
+  - first:
+      213: -3614743408810256989
+    second: YUNUS_12
+  - first:
+      213: -8356683152494438954
+    second: YUNUS_13
+  - first:
+      213: -9219690934103206047
+    second: YUNUS_14
+  - first:
+      213: 3088458093813919781
+    second: YUNUS_15
+  - first:
+      213: -6359453222688034212
+    second: YUNUS_16
+  - first:
+      213: 2221945342256858361
+    second: YUNUS_17
+  - first:
+      213: -4689949665679813138
+    second: YUNUS_18
+  - first:
+      213: -3013909362833078769
+    second: YUNUS_19
+  - first:
+      213: 8243045997852138041
+    second: YUNUS_20
+  - first:
+      213: -1307301017582458388
+    second: YUNUS_21
+  - first:
+      213: -8115957294164208709
+    second: YUNUS_22
+  - first:
+      213: -3094184815675064091
+    second: YUNUS_23
+  - first:
+      213: 4927461608833556194
+    second: YUNUS_24
+  - first:
+      213: -5487391260262543515
+    second: YUNUS_25
+  - first:
+      213: -3573625655905309400
+    second: YUNUS_26
+  - first:
+      213: 6300581493436614780
+    second: YUNUS_27
+  - first:
+      213: 4338440118800199883
+    second: YUNUS_28
+  - first:
+      213: -8231912339100279486
+    second: YUNUS_29
+  - first:
+      213: -1858057437550437531
+    second: YUNUS_30
+  - first:
+      213: 6723033269985119438
+    second: YUNUS_31
+  - first:
+      213: 3294809509263969169
+    second: YUNUS_32
+  - first:
+      213: 117731226541990677
+    second: YUNUS_33
+  - first:
+      213: -8572152436756592953
+    second: YUNUS_34
+  - first:
+      213: -8717461534136311834
+    second: YUNUS_35
+  - first:
+      213: 3699740970745455709
+    second: YUNUS_36
+  - first:
+      213: 8321432266584376376
+    second: YUNUS_37
+  - first:
+      213: -1815680154518598585
+    second: YUNUS_38
+  - first:
+      213: -7455674255007216711
+    second: YUNUS_39
+  - first:
+      213: -5748172839843460273
+    second: YUNUS_40
+  - first:
+      213: 6669342846985407256
+    second: YUNUS_41
+  - first:
+      213: 5511274770482396424
+    second: YUNUS_42
+  - first:
+      213: 7861858907983560120
+    second: YUNUS_43
+  - first:
+      213: 7422819724326627776
+    second: YUNUS_44
+  - first:
+      213: 4149247581547172785
+    second: YUNUS_45
+  - first:
+      213: 9159573970431196055
+    second: YUNUS_46
+  - first:
+      213: 6583442585154353278
+    second: YUNUS_47
+  - first:
+      213: -2508803358823898319
+    second: YUNUS_48
+  - first:
+      213: -4663802916291822905
+    second: YUNUS_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: YUNUS_0
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 793
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c61a9fce2389aca0800000000000000
+      internalID: -6005124391047129402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_1
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 562
+        width: 273
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4960ff2b8919957c0800000000000000
+      internalID: -4082071502210529644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_2
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 805
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f47061e548a5160800000000000000
+      internalID: 7015064909214338876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_3
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 768
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf277c7257a5de3d0800000000000000
+      internalID: -3175782703001275653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_4
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 782
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b7ba9f4642edae0800000000000000
+      internalID: -1522739607900554438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_5
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 812
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b61eedf992407930800000000000000
+      internalID: 4138881286711154352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_6
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 794
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0cdff1a35dfa6a0800000000000000
+      internalID: -6435690896867606353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_7
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 817
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d334e28c26cfac10800000000000000
+      internalID: 2067088648463201240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_8
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 632
+        width: 144
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d50aeac8e2663e0800000000000000
+      internalID: -2060908597715378803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_9
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 761
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8d8a9735bf1fba0800000000000000
+      internalID: -6056783687894640408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_10
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 638
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8d3e38e86426030800000000000000
+      internalID: 3486426639450233001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_11
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 755
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd8a03b96acc16f0800000000000000
+      internalID: -712472085707190799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_12
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 759
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a51eab750ad5ddc0800000000000000
+      internalID: -3614743408810256989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_13
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 769
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5d31bc2f8170c80800000000000000
+      internalID: -8356683152494438954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_14
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 632
+        width: 115
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16793e581f31d0080800000000000000
+      internalID: -9219690934103206047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_15
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 757
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5207571e5486cda20800000000000000
+      internalID: 3088458093813919781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_16
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 769
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5277ffdcfeaeb7a0800000000000000
+      internalID: -6359453222688034212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_17
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 638
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4cd83348fe5de10800000000000000
+      internalID: 2221945342256858361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_18
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 720
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee551b2a0a3f9eeb0800000000000000
+      internalID: -4689949665679813138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_19
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 634
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f064c1327617c26d0800000000000000
+      internalID: -3013909362833078769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_20
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 716
+        width: 56
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a9e2959ae256270800000000000000
+      internalID: 8243045997852138041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_21
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 709
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9ad70a6a88bdde0800000000000000
+      internalID: -1307301017582458388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_22
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 724
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb31a1557d35e5f80800000000000000
+      internalID: -8115957294164208709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_23
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 561
+        width: 185
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0c748cd4f3f05d0800000000000000
+      internalID: -3094184815675064091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_24
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 621
+        width: 231
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee16e6f93cd16440800000000000000
+      internalID: 4927461608833556194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_25
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 518
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fc774e8bed8d3b0800000000000000
+      internalID: -5487391260262543515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_26
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 431
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82daa8b566ee76ec0800000000000000
+      internalID: -3573625655905309400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_27
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 395
+        width: 49
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7880b28c79207750800000000000000
+      internalID: 6300581493436614780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_28
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 432
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0b3605d4c353c30800000000000000
+      internalID: 4338440118800199883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_29
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 225
+        width: 280
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dd5c5975f52cd80800000000000000
+      internalID: -8231912339100279486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_30
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 456
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b988eda9ad636e0800000000000000
+      internalID: -1858057437550437531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_31
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 410
+        width: 51
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc889e83230d4d50800000000000000
+      internalID: 6723033269985119438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_32
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 442
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b0242cac389bd20800000000000000
+      internalID: 3294809509263969169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_33
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 406
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513a1014de342a100800000000000000
+      internalID: 117731226541990677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_34
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 375
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6cf96a6c8990980800000000000000
+      internalID: -8572152436756592953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_35
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 298
+        width: 27
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef5caafbea550780800000000000000
+      internalID: -8717461534136311834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_36
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 384
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54ed329fce185330800000000000000
+      internalID: 3699740970745455709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_37
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 357
+        width: 17
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8344c30ce8aab7370800000000000000
+      internalID: 8321432266584376376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_38
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 396
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c4134f4886dc6e0800000000000000
+      internalID: -1815680154518598585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_39
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 248
+        width: 293
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb054554cf188890800000000000000
+      internalID: -7455674255007216711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_40
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 358
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b059dd1436a30b0800000000000000
+      internalID: -5748172839843460273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_41
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 354
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b8bdfcbf34e8c50800000000000000
+      internalID: 6669342846985407256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_42
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 225
+        width: 182
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dfc2a243bfb7c40800000000000000
+      internalID: 5511274770482396424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_43
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 225
+        width: 148
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdb99cd50fea1d60800000000000000
+      internalID: 7861858907983560120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_44
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 221
+        width: 281
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c960442637230760800000000000000
+      internalID: 7422819724326627776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_45
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 356
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3944711b6159930800000000000000
+      internalID: 4149247581547172785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_46
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 232
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b37712ff75d1f70800000000000000
+      internalID: 9159573970431196055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_47
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 220
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78fd4f86261d5b50800000000000000
+      internalID: 6583442585154353278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_48
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 234
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133aef923a0fe2dd0800000000000000
+      internalID: -2508803358823898319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YUNUS_49
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 248
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cabeff15f7d64fb0800000000000000
+      internalID: -4663802916291822905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      YUNUS_0: -6005124391047129402
+      YUNUS_1: -4082071502210529644
+      YUNUS_10: 3486426639450233001
+      YUNUS_11: -712472085707190799
+      YUNUS_12: -3614743408810256989
+      YUNUS_13: -8356683152494438954
+      YUNUS_14: -9219690934103206047
+      YUNUS_15: 3088458093813919781
+      YUNUS_16: -6359453222688034212
+      YUNUS_17: 2221945342256858361
+      YUNUS_18: -4689949665679813138
+      YUNUS_19: -3013909362833078769
+      YUNUS_2: 7015064909214338876
+      YUNUS_20: 8243045997852138041
+      YUNUS_21: -1307301017582458388
+      YUNUS_22: -8115957294164208709
+      YUNUS_23: -3094184815675064091
+      YUNUS_24: 4927461608833556194
+      YUNUS_25: -5487391260262543515
+      YUNUS_26: -3573625655905309400
+      YUNUS_27: 6300581493436614780
+      YUNUS_28: 4338440118800199883
+      YUNUS_29: -8231912339100279486
+      YUNUS_3: -3175782703001275653
+      YUNUS_30: -1858057437550437531
+      YUNUS_31: 6723033269985119438
+      YUNUS_32: 3294809509263969169
+      YUNUS_33: 117731226541990677
+      YUNUS_34: -8572152436756592953
+      YUNUS_35: -8717461534136311834
+      YUNUS_36: 3699740970745455709
+      YUNUS_37: 8321432266584376376
+      YUNUS_38: -1815680154518598585
+      YUNUS_39: -7455674255007216711
+      YUNUS_4: -1522739607900554438
+      YUNUS_40: -5748172839843460273
+      YUNUS_41: 6669342846985407256
+      YUNUS_42: 5511274770482396424
+      YUNUS_43: 7861858907983560120
+      YUNUS_44: 7422819724326627776
+      YUNUS_45: 4149247581547172785
+      YUNUS_46: 9159573970431196055
+      YUNUS_47: 6583442585154353278
+      YUNUS_48: -2508803358823898319
+      YUNUS_49: -4663802916291822905
+      YUNUS_5: 4138881286711154352
+      YUNUS_6: -6435690896867606353
+      YUNUS_7: 2067088648463201240
+      YUNUS_8: -2060908597715378803
+      YUNUS_9: -6056783687894640408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

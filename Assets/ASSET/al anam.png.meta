@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: dfba36c33269e4a42ab726297eb2c3cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3000269541614566263
+    second: al anam_0
+  - first:
+      213: 2682074452765250763
+    second: al anam_1
+  - first:
+      213: -1903993059598742767
+    second: al anam_2
+  - first:
+      213: -4913748503123618061
+    second: al anam_3
+  - first:
+      213: -1750512680793150104
+    second: al anam_4
+  - first:
+      213: -6224879287143943160
+    second: al anam_5
+  - first:
+      213: -6335947725989166676
+    second: al anam_6
+  - first:
+      213: -8511434803154293093
+    second: al anam_7
+  - first:
+      213: -5821059182438429519
+    second: al anam_8
+  - first:
+      213: 8658202967614818236
+    second: al anam_9
+  - first:
+      213: 8208745737800787413
+    second: al anam_10
+  - first:
+      213: -2977701199236058120
+    second: al anam_11
+  - first:
+      213: -710880673413933597
+    second: al anam_12
+  - first:
+      213: 795276663597183011
+    second: al anam_13
+  - first:
+      213: 4699200340366549683
+    second: al anam_14
+  - first:
+      213: 6055070111838223047
+    second: al anam_15
+  - first:
+      213: 7654513741687077204
+    second: al anam_16
+  - first:
+      213: -7310623115458185275
+    second: al anam_17
+  - first:
+      213: -4677455157307598458
+    second: al anam_18
+  - first:
+      213: -7191451447069312437
+    second: al anam_19
+  - first:
+      213: 8065464368813381511
+    second: al anam_20
+  - first:
+      213: -3677640058813360637
+    second: al anam_21
+  - first:
+      213: -5026026696129055749
+    second: al anam_22
+  - first:
+      213: -7200274219068363532
+    second: al anam_23
+  - first:
+      213: -9184933136579426204
+    second: al anam_24
+  - first:
+      213: -1226761998951300117
+    second: al anam_25
+  - first:
+      213: 7486812537374109542
+    second: al anam_26
+  - first:
+      213: 672864563303170639
+    second: al anam_27
+  - first:
+      213: 5158744867043320936
+    second: al anam_28
+  - first:
+      213: 3952036714368824243
+    second: al anam_29
+  - first:
+      213: -6031751660306768321
+    second: al anam_30
+  - first:
+      213: 1388044649668630168
+    second: al anam_31
+  - first:
+      213: 8739193697234378021
+    second: al anam_32
+  - first:
+      213: -1571877087549495362
+    second: al anam_33
+  - first:
+      213: -8792907199840386658
+    second: al anam_34
+  - first:
+      213: -4897221987321295932
+    second: al anam_35
+  - first:
+      213: 7443338121302121621
+    second: al anam_36
+  - first:
+      213: -1664518688465726933
+    second: al anam_37
+  - first:
+      213: -6811252437079822
+    second: al anam_38
+  - first:
+      213: -4936884842439713789
+    second: al anam_39
+  - first:
+      213: 4065282943222787365
+    second: al anam_40
+  - first:
+      213: -6619161006600549820
+    second: al anam_41
+  - first:
+      213: 1539105567582773100
+    second: al anam_42
+  - first:
+      213: -3604894653323081291
+    second: al anam_43
+  - first:
+      213: 385507666673409851
+    second: al anam_44
+  - first:
+      213: 6270565704952062009
+    second: al anam_45
+  - first:
+      213: 7430588066938185060
+    second: al anam_46
+  - first:
+      213: -4115392023546644456
+    second: al anam_47
+  - first:
+      213: 2283224779291266077
+    second: al anam_48
+  - first:
+      213: -8637754714360788803
+    second: al anam_49
+  - first:
+      213: -1915159449184291918
+    second: al anam_50
+  - first:
+      213: 4692350387358628728
+    second: al anam_51
+  - first:
+      213: 7295321280877103397
+    second: al anam_52
+  - first:
+      213: 8495217387164336478
+    second: al anam_53
+  - first:
+      213: 110294021289483397
+    second: al anam_54
+  - first:
+      213: -7606430889532640813
+    second: al anam_55
+  - first:
+      213: -969420916213383379
+    second: al anam_56
+  - first:
+      213: 6809831066819324575
+    second: al anam_57
+  - first:
+      213: 2031642067894849819
+    second: al anam_58
+  - first:
+      213: -7192990864110372616
+    second: al anam_59
+  - first:
+      213: 1735619788579482464
+    second: al anam_60
+  - first:
+      213: -5124801405550432981
+    second: al anam_61
+  - first:
+      213: -1573360545667252153
+    second: al anam_62
+  - first:
+      213: -4652454594676625815
+    second: al anam_63
+  - first:
+      213: -1568006981890268539
+    second: al anam_64
+  - first:
+      213: 1263618581147721107
+    second: al anam_65
+  - first:
+      213: 8487107771146081869
+    second: al anam_66
+  - first:
+      213: -4314454096478533331
+    second: al anam_67
+  - first:
+      213: 3477372110285136256
+    second: al anam_68
+  - first:
+      213: 7915943396963975912
+    second: al anam_69
+  - first:
+      213: -5511774951436177647
+    second: al anam_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: al anam_0
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 764
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b3c52804913a920800000000000000
+      internalID: 3000269541614566263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_1
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 794
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4193a2184a83520800000000000000
+      internalID: 2682074452765250763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_2
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 711
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bcecb6668a395e0800000000000000
+      internalID: -1903993059598742767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_3
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 736
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f695b345cbdecbb0800000000000000
+      internalID: -4913748503123618061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_4
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 710
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86de18ecdfde4b7e0800000000000000
+      internalID: -1750512680793150104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_5
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 727
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8043918e449cc99a0800000000000000
+      internalID: -6224879287143943160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_6
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 593
+        width: 138
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1c8fccc113218a0800000000000000
+      internalID: -6335947725989166676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_7
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 697
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e671d542f41e980800000000000000
+      internalID: -8511434803154293093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_8
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 732
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc4b3ec381773fa0800000000000000
+      internalID: -5821059182438429519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_9
+      rect:
+        serializedVersion: 2
+        x: 2109
+        y: 723
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb70ae5d9bd182870800000000000000
+      internalID: 8658202967614818236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_10
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 585
+        width: 107
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d52e19b1c25be170800000000000000
+      internalID: 8208745737800787413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_11
+      rect:
+        serializedVersion: 2
+        x: 2296
+        y: 742
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3b74c29841da6d0800000000000000
+      internalID: -2977701199236058120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_12
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 586
+        width: 99
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5d87f3bc17226f0800000000000000
+      internalID: -710880673413933597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 696
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3203ed779e3690b00800000000000000
+      internalID: 795276663597183011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_14
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 591
+        width: 76
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b261f7efc9e63140800000000000000
+      internalID: 4699200340366549683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_15
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 691
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cab3328f2ee70450800000000000000
+      internalID: 6055070111838223047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_16
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 586
+        width: 99
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459ba9551bb4a3a60800000000000000
+      internalID: 7654513741687077204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_17
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 696
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7fa5482037b8a90800000000000000
+      internalID: -7310623115458185275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_18
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 593
+        width: 141
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6899cdf0157561fb0800000000000000
+      internalID: -4677455157307598458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_19
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 691
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4af6f5c205d23c90800000000000000
+      internalID: -7191451447069312437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_20
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 682
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78711bb5c194eef60800000000000000
+      internalID: 8065464368813381511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_21
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 598
+        width: 26
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306deaaf9d566fcc0800000000000000
+      internalID: -3677640058813360637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_22
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 599
+        width: 26
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3f8915957ff3ab0800000000000000
+      internalID: -5026026696129055749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_23
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 675
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fce6071fbc731c90800000000000000
+      internalID: -7200274219068363532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_24
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 673
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4680874e9ff888080800000000000000
+      internalID: -9184933136579426204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_25
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 684
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be34f8c267aa9fee0800000000000000
+      internalID: -1226761998951300117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_26
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 527
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fef1ef55086e760800000000000000
+      internalID: 7486812537374109542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_27
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 534
+        width: 93
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4242ad51ce765900800000000000000
+      internalID: 672864563303170639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_28
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 526
+        width: 192
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864acf6df1b879740800000000000000
+      internalID: 5158744867043320936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_29
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 530
+        width: 196
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b37143f37478d630800000000000000
+      internalID: 3952036714368824243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_30
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 551
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3eda0292d9ea4ca0800000000000000
+      internalID: -6031751660306768321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_31
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 526
+        width: 159
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89651e33143534310800000000000000
+      internalID: 1388044649668630168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_32
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 551
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ddcfa8d5ad74970800000000000000
+      internalID: 8739193697234378021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_33
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 532
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb76906fd129f2ae0800000000000000
+      internalID: -1571877087549495362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_34
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 530
+        width: 340
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e910a821d7159f580800000000000000
+      internalID: -8792907199840386658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_35
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 534
+        width: 93
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb4b739c82990cb0800000000000000
+      internalID: -4897221987321295932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_36
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 447
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c1657b59c0c4760800000000000000
+      internalID: 7443338121302121621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_37
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 411
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b225004621176e8e0800000000000000
+      internalID: -1664518688465726933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_38
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 422
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f82306b33dc7eff0800000000000000
+      internalID: -6811252437079822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_39
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 416
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cde5d7469ac7bb0800000000000000
+      internalID: -4936884842439713789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_40
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 431
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52daf3e4c49ca6830800000000000000
+      internalID: 4065282943222787365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_41
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 422
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a057262240424a0800000000000000
+      internalID: -6619161006600549820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_42
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 182
+        width: 255
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fd893fb500c5510800000000000000
+      internalID: 1539105567582773100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_43
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 393
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b909ff8967d8fdc0800000000000000
+      internalID: -3604894653323081291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_44
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 404
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f124a2e29995500800000000000000
+      internalID: 385507666673409851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_45
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 283
+        width: 26
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9302a682946850750800000000000000
+      internalID: 6270565704952062009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_46
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 386
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4656b1a5a70ce1760800000000000000
+      internalID: 7430588066938185060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_47
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 394
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818b60542c033e6c0800000000000000
+      internalID: -4115392023546644456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_48
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 378
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c8608f6d4afaf10800000000000000
+      internalID: 2283224779291266077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_49
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 391
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8c1912ad7802880800000000000000
+      internalID: -8637754714360788803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_50
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 287
+        width: 29
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3332fb0acfb65e0800000000000000
+      internalID: -1915159449184291918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_51
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 283
+        width: 26
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b7d20f0d39e1140800000000000000
+      internalID: 4692350387358628728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_52
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 381
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529070d7d003e3560800000000000000
+      internalID: 7295321280877103397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_53
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 359
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5107ab343315e570800000000000000
+      internalID: 8495217387164336478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_54
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 376
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c1fc7f3d7d78100800000000000000
+      internalID: 110294021289483397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_55
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 396
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d139d41867807690800000000000000
+      internalID: -7606430889532640813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_56
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 391
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f744b10dceb82f0800000000000000
+      internalID: -969420916213383379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_57
+      rect:
+        serializedVersion: 2
+        x: 2291
+        y: 287
+        width: 28
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a6f267641618e50800000000000000
+      internalID: 6809831066819324575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_58
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 364
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11dc9752b7d13c10800000000000000
+      internalID: 2031642067894849819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_59
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 367
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f832105bec5d2c90800000000000000
+      internalID: -7192990864110372616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_60
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 277
+        width: 196
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b2b638009261810800000000000000
+      internalID: 1735619788579482464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_61
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 274
+        width: 140
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d6eb5264c01e8b0800000000000000
+      internalID: -5124801405550432981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_62
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 214
+        width: 437
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74083e37bec4a2ae0800000000000000
+      internalID: -1573360545667252153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_63
+      rect:
+        serializedVersion: 2
+        x: 2149
+        y: 274
+        width: 139
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e6aa622392f6fb0800000000000000
+      internalID: -4652454594676625815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_64
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 213
+        width: 253
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582291725f15d3ae0800000000000000
+      internalID: -1568006981890268539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_65
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 197
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d94e49766498110800000000000000
+      internalID: 1263618581147721107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_66
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 218
+        width: 92
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d469e9d1d8348c570800000000000000
+      internalID: 8487107771146081869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_67
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 221
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d290ba3bbdaff14c0800000000000000
+      internalID: -4314454096478533331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_68
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 173
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0816569a28b124030800000000000000
+      internalID: 3477372110285136256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_69
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 155
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2032e34941bdd60800000000000000
+      internalID: 7915943396963975912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: al anam_70
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 170
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f20c162ed3283b0800000000000000
+      internalID: -5511774951436177647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      al anam_0: 3000269541614566263
+      al anam_1: 2682074452765250763
+      al anam_10: 8208745737800787413
+      al anam_11: -2977701199236058120
+      al anam_12: -710880673413933597
+      al anam_13: 795276663597183011
+      al anam_14: 4699200340366549683
+      al anam_15: 6055070111838223047
+      al anam_16: 7654513741687077204
+      al anam_17: -7310623115458185275
+      al anam_18: -4677455157307598458
+      al anam_19: -7191451447069312437
+      al anam_2: -1903993059598742767
+      al anam_20: 8065464368813381511
+      al anam_21: -3677640058813360637
+      al anam_22: -5026026696129055749
+      al anam_23: -7200274219068363532
+      al anam_24: -9184933136579426204
+      al anam_25: -1226761998951300117
+      al anam_26: 7486812537374109542
+      al anam_27: 672864563303170639
+      al anam_28: 5158744867043320936
+      al anam_29: 3952036714368824243
+      al anam_3: -4913748503123618061
+      al anam_30: -6031751660306768321
+      al anam_31: 1388044649668630168
+      al anam_32: 8739193697234378021
+      al anam_33: -1571877087549495362
+      al anam_34: -8792907199840386658
+      al anam_35: -4897221987321295932
+      al anam_36: 7443338121302121621
+      al anam_37: -1664518688465726933
+      al anam_38: -6811252437079822
+      al anam_39: -4936884842439713789
+      al anam_4: -1750512680793150104
+      al anam_40: 4065282943222787365
+      al anam_41: -6619161006600549820
+      al anam_42: 1539105567582773100
+      al anam_43: -3604894653323081291
+      al anam_44: 385507666673409851
+      al anam_45: 6270565704952062009
+      al anam_46: 7430588066938185060
+      al anam_47: -4115392023546644456
+      al anam_48: 2283224779291266077
+      al anam_49: -8637754714360788803
+      al anam_5: -6224879287143943160
+      al anam_50: -1915159449184291918
+      al anam_51: 4692350387358628728
+      al anam_52: 7295321280877103397
+      al anam_53: 8495217387164336478
+      al anam_54: 110294021289483397
+      al anam_55: -7606430889532640813
+      al anam_56: -969420916213383379
+      al anam_57: 6809831066819324575
+      al anam_58: 2031642067894849819
+      al anam_59: -7192990864110372616
+      al anam_6: -6335947725989166676
+      al anam_60: 1735619788579482464
+      al anam_61: -5124801405550432981
+      al anam_62: -1573360545667252153
+      al anam_63: -4652454594676625815
+      al anam_64: -1568006981890268539
+      al anam_65: 1263618581147721107
+      al anam_66: 8487107771146081869
+      al anam_67: -4314454096478533331
+      al anam_68: 3477372110285136256
+      al anam_69: 7915943396963975912
+      al anam_7: -8511434803154293093
+      al anam_70: -5511774951436177647
+      al anam_8: -5821059182438429519
+      al anam_9: 8658202967614818236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
