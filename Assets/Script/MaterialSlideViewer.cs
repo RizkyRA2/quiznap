@@ -141,6 +141,7 @@ public class MaterialSlideViewer : MonoBehaviour, IBeginDragHandler, IDragHandle
 		if (targetIndex == currentIndex) return;
 
 		currentIndex = targetIndex;
+		QuizAudioManager.Instance?.PlayPageSwipe();
 
 		if (slideRect == null || transitionDuration <= 0f || !isActiveAndEnabled)
 		{

@@ -47,6 +47,9 @@ public class UIPanel : MonoBehaviour
 	[Header("Back")]
 	[SerializeField] private bool closeOnBack = true;
 
+	[Header("Audio")]
+	[SerializeField] private bool playOpenSfx = true;
+
 	public bool IsOpen { get; private set; }
 	public bool CloseOnBack => closeOnBack;
 
@@ -146,6 +149,7 @@ public class UIPanel : MonoBehaviour
 
 		CancelTweens();
 		IsOpen = true;
+		if (playOpenSfx) QuizAudioManager.Instance?.PlayPanelOpen();
 
 		bool wasVisible = gameObject.activeSelf && cg.alpha > 0.01f; // sedang di tengah animasi hide
 		gameObject.SetActive(true);

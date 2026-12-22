@@ -36,6 +36,8 @@ public class AnimatedButton : MonoBehaviour,
 	[Tooltip("Putar SFX klik tombol melalui QuizAudioManager saat tombol ditekan.")]
 	[SerializeField] private bool playClickSfx = true;
 
+	public bool PlayClickSfx => playClickSfx;
+
 	private Vector3 baseScale;
 	private Quaternion baseRot;
 	private Selectable selectable;

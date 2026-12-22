@@ -88,6 +88,16 @@ public class QuizManager : MonoBehaviour
 	[SerializeField] private string motivation1Star = "Semangat! Coba pelajari kembali materinya, ya.";
 	[SerializeField] private string motivation0Stars = "Jangan menyerah, yuk baca materinya lagi!";
 
+	[Header("Juice & Animasi (opsional)")]
+	[SerializeField] private QuizJuiceEffects juiceEffects;
+	[SerializeField] private RectTransform questionPanelShakeTarget;
+	[SerializeField] private Image[] starImages;
+	[SerializeField] private Sprite starFilledSprite;
+	[SerializeField] private Sprite starEmptySprite;
+	[SerializeField] private float scoreCountUpDuration = 0.6f;
+	[SerializeField] private float starStaggerDelay = 0.18f;
+	[SerializeField] private float starPopScale = 1.35f;
+
 	[Header("Events")]
 	[Tooltip("true = benar, false = salah. Sambungkan ke suara.")]
 	public BoolEvent onAnswered;
@@ -122,6 +132,8 @@ public class QuizManager : MonoBehaviour
 	private int progressTweenId = -1;
 	private Vector3 streakBaseScale = Vector3.one;
 	private bool streakScaleCached;
+	private Vector3[] starBaseScales;
+	private bool starScalesCached;
 	private bool locked = true;
 
 	// ───────────────────────── Lifecycle ─────────────────────────
@@ -135,6 +147,7 @@ public class QuizManager : MonoBehaviour
 		if (restartButton != null) restartButton.onClick.AddListener(StartQuiz);
 
 		CacheStreakScale();
+		CacheStarScales();
 	}
 
 	private void OnEnable()
@@ -147,6 +160,7 @@ public class QuizManager : MonoBehaviour
 		StopAllCoroutines();
 		CancelProgressTween();
 		ResetStreakVisual();
+		ResetStarScales();
 		locked = true;
 	}
 
@@ -414,11 +428,17 @@ public class QuizManager : MonoBehaviour
 				triggeredStreak = true;
 				ShowStreak();
 			}
+			if (scoreText != null && juiceEffects != null)
+				juiceEffects.PlayPunchScale(scoreText.transform, 1.22f, 0.22f);
+			if (juiceEffects != null)
+				juiceEffects.PlayConfettiBurst(Vector2.zero, 12);
 		}
 		else
 		{
 			currentStreak = 0;
 			HideStreak();
+			if (juiceEffects != null && questionPanelShakeTarget != null)
+				juiceEffects.PlayPanelShake(questionPanelShakeTarget, 8f, 0.25f);
 		}
 
 		for (int i = 0; i < options.Length && i < q.options.Count; i++)
@@ -515,6 +535,7 @@ public class QuizManager : MonoBehaviour
 		string starLine = string.Format(starsFormat, lastStars);
 		string highScoreLine = string.Format(highScoreFormat, highScore, total) + (isNewBest ? newHighScoreSuffix : string.Empty);
 		string motivation = GetMotivation(lastStars);
+		bool combinedResult = starsText == null && highScoreText == null && motivationText == null;
 
 		if (starsText != null) QuizText.Set(starsText, starLine);
 		if (highScoreText != null) QuizText.Set(highScoreText, highScoreLine);
@@ -522,19 +543,112 @@ public class QuizManager : MonoBehaviour
 
 		if (resultText != null)
 		{
-			string mainLine = string.Format(resultFormat, score, total);
-			if (starsText == null && highScoreText == null && motivationText == null)
-			{
-				QuizText.Set(resultText, $"{mainLine}\n{starLine}\n{highScoreLine}\n{motivation}");
-			}
-			else
-			{
-				QuizText.Set(resultText, mainLine);
-			}
+			string initialMain = string.Format(resultFormat, scoreCountUpDuration > 0f ? 0 : score, total);
+			QuizText.Set(resultText, combinedResult ? $"{initialMain}\n{starLine}\n{highScoreLine}\n{motivation}" : initialMain);
 		}
+
+		PrepareStarsForReveal();
 
 		if (resultPanel != null) resultPanel.Show();
 		onFinished?.Invoke(score, total);
+
+		if (scoreCountUpDuration > 0f && resultText != null && isActiveAndEnabled)
+			StartCoroutine(CountUpScoreRoutine(score, total, combinedResult, starLine, highScoreLine, motivation));
+
+		if (starImages != null && starImages.Length > 0 && isActiveAndEnabled)
+			StartCoroutine(StaggerStarsRoutine(lastStars));
+
+		if (lastStars >= 2 && juiceEffects != null)
+			juiceEffects.PlayConfettiBurst(new Vector2(0f, 80f), 18);
+	}
+
+	private void CacheStarScales()
+	{
+		if (starScalesCached || starImages == null || starImages.Length == 0) return;
+		starBaseScales = new Vector3[starImages.Length];
+		for (int i = 0; i < starImages.Length; i++)
+			starBaseScales[i] = starImages[i] != null ? starImages[i].transform.localScale : Vector3.one;
+		starScalesCached = true;
+	}
+
+	private void ResetStarScales()
+	{
+		if (!starScalesCached || starImages == null) return;
+		for (int i = 0; i < starImages.Length; i++)
+		{
+			if (starImages[i] == null) continue;
+			LeanTween.cancel(starImages[i].gameObject);
+			starImages[i].transform.localScale = starBaseScales[i];
+		}
+	}
+
+	private void PrepareStarsForReveal()
+	{
+		if (starImages == null || starImages.Length == 0) return;
+		CacheStarScales();
+		for (int i = 0; i < starImages.Length; i++)
+		{
+			Image img = starImages[i];
+			if (img == null) continue;
+			LeanTween.cancel(img.gameObject);
+			if (starEmptySprite != null) img.sprite = starEmptySprite;
+			img.transform.localScale = starBaseScales[i] * 0.6f;
+		}
+	}
+
+	private IEnumerator CountUpScoreRoutine(int targetScore, int total, bool combined, string starLine, string highScoreLine, string motivation)
+	{
+		float t = 0f;
+		float dur = Mathf.Max(0.05f, scoreCountUpDuration);
+		int lastShown = -1;
+
+		while (t < dur)
+		{
+			t += Time.unscaledDeltaTime;
+			float k = Mathf.Clamp01(t / dur);
+			float eased = 1f - (1f - k) * (1f - k) * (1f - k); // easeOutCubic
+			int shown = Mathf.RoundToInt(Mathf.Lerp(0f, targetScore, eased));
+			if (shown != lastShown)
+			{
+				lastShown = shown;
+				string mainLine = string.Format(resultFormat, shown, total);
+				QuizText.Set(resultText, combined ? $"{mainLine}\n{starLine}\n{highScoreLine}\n{motivation}" : mainLine);
+			}
+			yield return null;
+		}
+
+		string finalLine = string.Format(resultFormat, targetScore, total);
+		QuizText.Set(resultText, combined ? $"{finalLine}\n{starLine}\n{highScoreLine}\n{motivation}" : finalLine);
+	}
+
+	private IEnumerator StaggerStarsRoutine(int earned)
+	{
+		yield return new WaitForSecondsRealtime(0.25f);
+		for (int i = 0; i < starImages.Length; i++)
+		{
+			Image img = starImages[i];
+			if (img == null) continue;
+
+			bool filled = i < earned;
+			if (filled && starFilledSprite != null) img.sprite = starFilledSprite;
+			else if (!filled && starEmptySprite != null) img.sprite = starEmptySprite;
+
+			if (filled)
+			{
+				img.transform.localScale = starBaseScales[i] * starPopScale;
+				LeanTween.scale(img.gameObject, starBaseScales[i], 0.30f)
+					.setEase(LeanTweenType.easeOutBack)
+					.setIgnoreTimeScale(true);
+				QuizAudioManager.Instance?.PlayStreak();
+				yield return new WaitForSecondsRealtime(starStaggerDelay);
+			}
+			else
+			{
+				LeanTween.scale(img.gameObject, starBaseScales[i], 0.22f)
+					.setEase(LeanTweenType.easeOutQuad)
+					.setIgnoreTimeScale(true);
+			}
+		}
 	}
 
 	private static int CalculateStars(float percent)
