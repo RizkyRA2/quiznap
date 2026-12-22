@@ -12,7 +12,7 @@ using UnityEngine.UI;
 /// </summary>
 [DisallowMultipleComponent]
 public class AnimatedButton : MonoBehaviour,
-    IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler, IPointerUpHandler
+    IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler, IPointerUpHandler, IPointerClickHandler
 {
 	public enum IdleStyle { None, Pulse, Heartbeat, Wiggle }
 
@@ -31,6 +31,10 @@ public class AnimatedButton : MonoBehaviour,
 	[SerializeField] private float pressTime = 0.08f;
 	[SerializeField] private float releaseTime = 0.35f;
 	[SerializeField] private bool ignoreHoverOnMobile = true;
+
+	[Header("Audio")]
+	[Tooltip("Putar SFX klik tombol melalui QuizAudioManager saat tombol ditekan.")]
+	[SerializeField] private bool playClickSfx = true;
 
 	private Vector3 baseScale;
 	private Quaternion baseRot;
@@ -150,6 +154,12 @@ public class AnimatedButton : MonoBehaviour,
 		if (!pressed) return;
 		pressed = false;
 		Refresh(true); // pop membal
+	}
+
+	public void OnPointerClick(PointerEventData e)
+	{
+		if (!Interactable || !playClickSfx) return;
+		QuizAudioManager.Instance?.PlayButtonClick();
 	}
 
 	private void Refresh(bool bounce)

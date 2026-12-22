@@ -11887,10 +11887,34 @@ MonoBehaviour:
   resultFormat: 'Skor: {0} / {1}'
   onAnswered:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2100000003}
+        m_TargetAssemblyTypeName: QuizAudioManager, Assembly-CSharp
+        m_MethodName: PlayAnswerFeedback
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   onFinished:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2100000003}
+        m_TargetAssemblyTypeName: QuizAudioManager, Assembly-CSharp
+        m_MethodName: PlayQuizFinish
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &538954510
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22649,6 +22673,7 @@ GameObject:
   - component: {fileID: 1022428270}
   - component: {fileID: 1022428272}
   - component: {fileID: 1022428273}
+  - component: {fileID: 2100000004}
   m_Layer: 0
   m_Name: PanelManager
   m_TagString: Untagged
@@ -22697,7 +22722,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PanelManager
   onBackWithNoPanel:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2100000004}
+        m_TargetAssemblyTypeName: AndroidExitController, Assembly-CSharp
+        m_MethodName: ShowExitDialog
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1022428273
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49178,6 +49215,83 @@ CanvasRenderer:
   m_GameObject: {fileID: 2134790730}
   m_CullTransparentMesh: 1
 --- !u!1660057539 &9223372036854775807
+--- !u!1 &2100000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2100000002}
+  - component: {fileID: 2100000003}
+  m_Layer: 0
+  m_Name: QuizAudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2100000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2100000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 285e5c142a1445619f22ecb16e7e7beb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuizAudioManager
+  sfxSource: {fileID: 0}
+  sfxMixerGroup: {fileID: 0}
+  sfxVolume: 0.85
+  buttonClickClip: {fileID: 8300000, guid: 0318b3e75ee24bce90dad7aa47c5e137, type: 3}
+  correctClip: {fileID: 8300000, guid: 16a92bf72dcd4c95b51a36098935d5bb, type: 3}
+  wrongClip: {fileID: 8300000, guid: f2637afefb69483e82a1f23a7f7bfc48, type: 3}
+  streakClip: {fileID: 8300000, guid: 30a6b86dd3f14a599606fcd44fda7450, type: 3}
+  quizFinishClip: {fileID: 8300000, guid: 392ea291d7414b53a2a774224fe766d2, type: 3}
+  clickPitchMin: 0.97
+  clickPitchMax: 1.03
+  clickVolumeMin: 0.9
+  clickVolumeMax: 1
+  onMuteChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &2100000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022428268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b870eeb23b7e4ed4b41de14ba3fb3bce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AndroidExitController
+  exitConfirmPanel: {fileID: 0}
+  messageText: {fileID: 0}
+  confirmMessage: Yakin ingin keluar dari aplikasi?
+  cancelButton: {fileID: 0}
+  confirmExitButton: {fileID: 0}
+  focusCancelOnOpen: 1
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
@@ -49185,3 +49299,4 @@ SceneRoots:
   - {fileID: 1444328149}
   - {fileID: 1022428271}
   - {fileID: 1999971030}
+  - {fileID: 2100000002}

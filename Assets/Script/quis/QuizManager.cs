@@ -40,6 +40,19 @@ public class QuizManager : MonoBehaviour
 	[SerializeField] private QuizOptionView[] options = new QuizOptionView[4];
 	[SerializeField] private bool animateOptionsIntro = true;
 
+	[Header("Progress Bar (opsional)")]
+	[SerializeField] private Slider progressSlider;
+	[SerializeField] private Image progressFillImage;
+	[SerializeField] private float progressTweenDuration = 0.35f;
+
+	[Header("Streak / Combo (opsional)")]
+	[SerializeField] private GameObject streakBadge;
+	[SerializeField] private TMP_Text streakText;
+	[SerializeField] private int streakThreshold = 2;
+	[SerializeField] private string streakFormat = "Hebat! {0}x Beruntun!";
+	[SerializeField] private float streakPopScale = 1.25f;
+	[SerializeField] private float streakSfxDelay = 0.16f;
+
 	[Header("Popup Benar / Salah")]
 	[SerializeField] private UIPanel feedbackPanel;
 	[SerializeField] private TMP_Text feedbackTitle;
@@ -62,8 +75,18 @@ public class QuizManager : MonoBehaviour
 	[Header("Panel hasil")]
 	[SerializeField] private UIPanel resultPanel;
 	[SerializeField] private TMP_Text resultText;
+	[SerializeField] private TMP_Text starsText;
+	[SerializeField] private TMP_Text highScoreText;
+	[SerializeField] private TMP_Text motivationText;
 	[SerializeField] private Button restartButton;
 	[SerializeField] private string resultFormat = "Skor: {0} / {1}";
+	[SerializeField] private string starsFormat = "Bintang: {0} / 3";
+	[SerializeField] private string highScoreFormat = "Skor Terbaik: {0} / {1}";
+	[SerializeField] private string newHighScoreSuffix = " (Baru!)";
+	[SerializeField] private string motivation3Stars = "MasyaAllah, pemahamanmu luar biasa!";
+	[SerializeField] private string motivation2Stars = "Bagus sekali! Terus tingkatkan pemahamanmu.";
+	[SerializeField] private string motivation1Star = "Semangat! Coba pelajari kembali materinya, ya.";
+	[SerializeField] private string motivation0Stars = "Jangan menyerah, yuk baca materinya lagi!";
 
 	[Header("Events")]
 	[Tooltip("true = benar, false = salah. Sambungkan ke suara.")]
@@ -73,6 +96,13 @@ public class QuizManager : MonoBehaviour
 
 	public int Score => score;
 	public int TotalQuestions => questions.Count;
+	public int CurrentStreak => currentStreak;
+	public int BestStreak => bestStreak;
+	public int EarnedStars => lastStars;
+	public int HighScore => GetSavedHighScore();
+
+	private const string HighScoreKeyPrefix = "quiznap_v1_hs_";
+	private const string BestStarsKeyPrefix = "quiznap_v1_stars_";
 
 	private class RuntimeQuestion
 	{
@@ -85,6 +115,13 @@ public class QuizManager : MonoBehaviour
 	private readonly List<RuntimeQuestion> questions = new List<RuntimeQuestion>();
 	private int current;
 	private int score;
+	private int currentStreak;
+	private int bestStreak;
+	private int lastStars;
+	private float displayedProgress;
+	private int progressTweenId = -1;
+	private Vector3 streakBaseScale = Vector3.one;
+	private bool streakScaleCached;
 	private bool locked = true;
 
 	// ───────────────────────── Lifecycle ─────────────────────────
@@ -96,11 +133,21 @@ public class QuizManager : MonoBehaviour
 
 		if (nextButton != null) nextButton.onClick.AddListener(OnNextPressed);
 		if (restartButton != null) restartButton.onClick.AddListener(StartQuiz);
+
+		CacheStreakScale();
 	}
 
 	private void OnEnable()
 	{
 		if (startOnEnable) StartQuiz();
+	}
+
+	private void OnDisable()
+	{
+		StopAllCoroutines();
+		CancelProgressTween();
+		ResetStreakVisual();
+		locked = true;
 	}
 
 	private void OnDestroy()
@@ -127,6 +174,11 @@ public class QuizManager : MonoBehaviour
 
 		score = 0;
 		current = 0;
+		currentStreak = 0;
+		bestStreak = 0;
+		lastStars = 0;
+		HideStreak();
+		SetProgressValue(0f, false);
 		ShowQuestion();
 	}
 
@@ -226,11 +278,120 @@ public class QuizManager : MonoBehaviour
 
 	private void UpdateHud()
 	{
+		int total = questions.Count;
+		int displayIndex = Mathf.Min(current + 1, total);
+
 		if (progressText != null)
-			QuizText.Set(progressText, string.Format(progressFormat, Mathf.Min(current + 1, questions.Count), questions.Count));
+			QuizText.Set(progressText, string.Format(progressFormat, displayIndex, total));
 
 		if (scoreText != null)
 			QuizText.Set(scoreText, string.Format(scoreFormat, score));
+
+		float targetProgress = total > 0 ? displayIndex / (float)total : 0f;
+		SetProgressValue(targetProgress, true);
+	}
+
+	private void SetProgressValue(float target, bool animate)
+	{
+		target = Mathf.Clamp01(target);
+		if (progressSlider == null && progressFillImage == null)
+		{
+			displayedProgress = target;
+			return;
+		}
+
+		CancelProgressTween();
+
+		if (!animate || progressTweenDuration <= 0f || !isActiveAndEnabled)
+		{
+			ApplyProgressValue(target);
+			return;
+		}
+
+		float from = displayedProgress;
+		progressTweenId = LeanTween.value(gameObject, ApplyProgressValue, from, target, progressTweenDuration)
+			.setEase(LeanTweenType.easeOutCubic)
+			.setIgnoreTimeScale(true)
+			.setOnComplete(() =>
+			{
+				progressTweenId = -1;
+				ApplyProgressValue(target);
+			})
+			.id;
+	}
+
+	private void ApplyProgressValue(float value)
+	{
+		displayedProgress = value;
+		if (progressSlider != null) progressSlider.value = value;
+		if (progressFillImage != null) progressFillImage.fillAmount = value;
+	}
+
+	private void CancelProgressTween()
+	{
+		if (progressTweenId != -1)
+		{
+			LeanTween.cancel(progressTweenId);
+			progressTweenId = -1;
+		}
+	}
+
+	private void CacheStreakScale()
+	{
+		if (streakScaleCached) return;
+		Transform t = GetStreakTarget();
+		if (t != null)
+		{
+			streakBaseScale = t.localScale;
+			streakScaleCached = true;
+		}
+	}
+
+	private Transform GetStreakTarget()
+	{
+		if (streakBadge != null) return streakBadge.transform;
+		if (streakText != null) return streakText.transform;
+		return null;
+	}
+
+	private void ShowStreak()
+	{
+		if (streakText != null)
+			QuizText.Set(streakText, string.Format(streakFormat, currentStreak));
+
+		if (streakBadge != null) streakBadge.SetActive(true);
+		else if (streakText != null) streakText.gameObject.SetActive(true);
+
+		Transform t = GetStreakTarget();
+		if (t == null) return;
+
+		CacheStreakScale();
+		LeanTween.cancel(t.gameObject);
+		t.localScale = streakBaseScale * streakPopScale;
+		LeanTween.scale(t.gameObject, streakBaseScale, 0.32f)
+			.setEase(LeanTweenType.easeOutBack)
+			.setIgnoreTimeScale(true);
+	}
+
+	private void HideStreak()
+	{
+		ResetStreakVisual();
+		if (streakBadge != null) streakBadge.SetActive(false);
+		else if (streakText != null) streakText.gameObject.SetActive(false);
+	}
+
+	private void ResetStreakVisual()
+	{
+		Transform t = GetStreakTarget();
+		if (t == null) return;
+		LeanTween.cancel(t.gameObject);
+		if (streakScaleCached) t.localScale = streakBaseScale;
+	}
+
+	private IEnumerator DelayedStreakSfx()
+	{
+		if (streakSfxDelay > 0f) yield return new WaitForSecondsRealtime(streakSfxDelay);
+		QuizAudioManager.Instance?.PlayStreak();
 	}
 
 	// ───────────────────────── Menjawab ─────────────────────────
@@ -242,7 +403,23 @@ public class QuizManager : MonoBehaviour
 
 		RuntimeQuestion q = questions[current];
 		bool correct = index == q.correct;
-		if (correct) score++;
+		bool triggeredStreak = false;
+		if (correct)
+		{
+			score++;
+			currentStreak++;
+			if (currentStreak > bestStreak) bestStreak = currentStreak;
+			if (currentStreak >= Mathf.Max(2, streakThreshold))
+			{
+				triggeredStreak = true;
+				ShowStreak();
+			}
+		}
+		else
+		{
+			currentStreak = 0;
+			HideStreak();
+		}
 
 		for (int i = 0; i < options.Length && i < q.options.Count; i++)
 		{
@@ -255,6 +432,7 @@ public class QuizManager : MonoBehaviour
 
 		UpdateHud();
 		onAnswered?.Invoke(correct);
+		if (triggeredStreak) StartCoroutine(DelayedStreakSfx());
 		StartCoroutine(FeedbackRoutine(correct, q));
 	}
 
@@ -320,11 +498,86 @@ public class QuizManager : MonoBehaviour
 	private void Finish()
 	{
 		locked = true;
+		SetProgressValue(1f, true);
+
+		int total = questions.Count;
+		float percent = total > 0 ? (score * 100f / total) : 0f;
+		lastStars = CalculateStars(percent);
+
+		int previousBest = GetSavedHighScore();
+		bool isNewBest = score > previousBest;
+		int highScore = isNewBest ? score : previousBest;
+		if (isNewBest || lastStars > GetSavedBestStars())
+		{
+			SaveProgress(highScore, Mathf.Max(lastStars, GetSavedBestStars()));
+		}
+
+		string starLine = string.Format(starsFormat, lastStars);
+		string highScoreLine = string.Format(highScoreFormat, highScore, total) + (isNewBest ? newHighScoreSuffix : string.Empty);
+		string motivation = GetMotivation(lastStars);
+
+		if (starsText != null) QuizText.Set(starsText, starLine);
+		if (highScoreText != null) QuizText.Set(highScoreText, highScoreLine);
+		if (motivationText != null) QuizText.Set(motivationText, motivation);
 
 		if (resultText != null)
-			QuizText.Set(resultText, string.Format(resultFormat, score, questions.Count));
+		{
+			string mainLine = string.Format(resultFormat, score, total);
+			if (starsText == null && highScoreText == null && motivationText == null)
+			{
+				QuizText.Set(resultText, $"{mainLine}\n{starLine}\n{highScoreLine}\n{motivation}");
+			}
+			else
+			{
+				QuizText.Set(resultText, mainLine);
+			}
+		}
 
 		if (resultPanel != null) resultPanel.Show();
-		onFinished?.Invoke(score, questions.Count);
+		onFinished?.Invoke(score, total);
+	}
+
+	private static int CalculateStars(float percent)
+	{
+		if (percent >= 85f) return 3;
+		if (percent >= 60f) return 2;
+		if (percent >= 30f) return 1;
+		return 0;
+	}
+
+	private string GetMotivation(int stars)
+	{
+		switch (stars)
+		{
+		case 3: return motivation3Stars;
+		case 2: return motivation2Stars;
+		case 1: return motivation1Star;
+		default: return motivation0Stars;
+		}
+	}
+
+	private string GetQuizKeySuffix()
+	{
+		string title = data != null ? data.quizTitle : null;
+		if (string.IsNullOrWhiteSpace(title)) return "default";
+		return title.Trim().ToLowerInvariant().Replace(' ', '_');
+	}
+
+	private int GetSavedHighScore()
+	{
+		return Mathf.Max(0, PlayerPrefs.GetInt(HighScoreKeyPrefix + GetQuizKeySuffix(), 0));
+	}
+
+	private int GetSavedBestStars()
+	{
+		return Mathf.Clamp(PlayerPrefs.GetInt(BestStarsKeyPrefix + GetQuizKeySuffix(), 0), 0, 3);
+	}
+
+	private void SaveProgress(int highScore, int bestStars)
+	{
+		string suffix = GetQuizKeySuffix();
+		PlayerPrefs.SetInt(HighScoreKeyPrefix + suffix, Mathf.Max(0, highScore));
+		PlayerPrefs.SetInt(BestStarsKeyPrefix + suffix, Mathf.Clamp(bestStars, 0, 3));
+		PlayerPrefs.Save();
 	}
 }
