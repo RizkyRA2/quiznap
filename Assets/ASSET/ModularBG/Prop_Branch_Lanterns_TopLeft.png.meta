@@ -1,0 +1,1196 @@
+fileFormatVersion: 2
+guid: 6525fb13340a13d4388d8f56ba4f9efe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1403107115094315109
+    second: Prop_Branch_Lanterns_TopLeft_0
+  - first:
+      213: 5085857861639544810
+    second: Prop_Branch_Lanterns_TopLeft_1
+  - first:
+      213: 3563875087721985925
+    second: Prop_Branch_Lanterns_TopLeft_2
+  - first:
+      213: -663649517016801453
+    second: Prop_Branch_Lanterns_TopLeft_3
+  - first:
+      213: -5153304575348585426
+    second: Prop_Branch_Lanterns_TopLeft_4
+  - first:
+      213: -5473203514525288060
+    second: Prop_Branch_Lanterns_TopLeft_5
+  - first:
+      213: -6000843555622689834
+    second: Prop_Branch_Lanterns_TopLeft_6
+  - first:
+      213: 5384181068476537645
+    second: Prop_Branch_Lanterns_TopLeft_7
+  - first:
+      213: -9049099431986075412
+    second: Prop_Branch_Lanterns_TopLeft_8
+  - first:
+      213: 2042751299837577101
+    second: Prop_Branch_Lanterns_TopLeft_9
+  - first:
+      213: 1067980188570993606
+    second: Prop_Branch_Lanterns_TopLeft_10
+  - first:
+      213: 2537831347326930059
+    second: Prop_Branch_Lanterns_TopLeft_11
+  - first:
+      213: -3836148530932745537
+    second: Prop_Branch_Lanterns_TopLeft_12
+  - first:
+      213: 6760247466896079860
+    second: Prop_Branch_Lanterns_TopLeft_13
+  - first:
+      213: 3420995899223296257
+    second: Prop_Branch_Lanterns_TopLeft_14
+  - first:
+      213: -291534586570783463
+    second: Prop_Branch_Lanterns_TopLeft_15
+  - first:
+      213: 1183619831848803780
+    second: Prop_Branch_Lanterns_TopLeft_16
+  - first:
+      213: 3445122378402683478
+    second: Prop_Branch_Lanterns_TopLeft_17
+  - first:
+      213: -2882208791811349934
+    second: Prop_Branch_Lanterns_TopLeft_18
+  - first:
+      213: 1892886415055933118
+    second: Prop_Branch_Lanterns_TopLeft_19
+  - first:
+      213: 5209724612459565525
+    second: Prop_Branch_Lanterns_TopLeft_20
+  - first:
+      213: -5417434720787768087
+    second: Prop_Branch_Lanterns_TopLeft_21
+  - first:
+      213: -6075903617194877714
+    second: Prop_Branch_Lanterns_TopLeft_22
+  - first:
+      213: -7348787487486915748
+    second: Prop_Branch_Lanterns_TopLeft_23
+  - first:
+      213: 9081916685129138719
+    second: Prop_Branch_Lanterns_TopLeft_24
+  - first:
+      213: 5602959259877345802
+    second: Prop_Branch_Lanterns_TopLeft_25
+  - first:
+      213: -5591426844590093970
+    second: Prop_Branch_Lanterns_TopLeft_26
+  - first:
+      213: -4173175182543585133
+    second: Prop_Branch_Lanterns_TopLeft_27
+  - first:
+      213: -7710572865390503250
+    second: Prop_Branch_Lanterns_TopLeft_28
+  - first:
+      213: 3849411526081859205
+    second: Prop_Branch_Lanterns_TopLeft_29
+  - first:
+      213: 652188988056354823
+    second: Prop_Branch_Lanterns_TopLeft_30
+  - first:
+      213: -1964125548933870664
+    second: Prop_Branch_Lanterns_TopLeft_31
+  - first:
+      213: 2841201036751495262
+    second: Prop_Branch_Lanterns_TopLeft_32
+  - first:
+      213: -4385994926808289772
+    second: Prop_Branch_Lanterns_TopLeft_33
+  - first:
+      213: -6075321853482577374
+    second: Prop_Branch_Lanterns_TopLeft_34
+  - first:
+      213: 6666688320447621905
+    second: Prop_Branch_Lanterns_TopLeft_35
+  - first:
+      213: 3624463863770495828
+    second: Prop_Branch_Lanterns_TopLeft_36
+  - first:
+      213: -593353642992864954
+    second: Prop_Branch_Lanterns_TopLeft_37
+  - first:
+      213: 7274077451823053549
+    second: Prop_Branch_Lanterns_TopLeft_38
+  - first:
+      213: 7299406312643305892
+    second: Prop_Branch_Lanterns_TopLeft_39
+  - first:
+      213: 2565417311516078776
+    second: Prop_Branch_Lanterns_TopLeft_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5601509bc76d87310800000000000000
+      internalID: 1403107115094315109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef172577c8949640800000000000000
+      internalID: 5085857861639544810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 42
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5877883928d657130800000000000000
+      internalID: 3563875087721985925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 37
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f9adac74e3ac6f0800000000000000
+      internalID: -663649517016801453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cc3f6cac8cb78b0800000000000000
+      internalID: -5153304575348585426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 26
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489fc4dd6664b04b0800000000000000
+      internalID: -5473203514525288060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ea6a7498b8bca0800000000000000
+      internalID: -6000843555622689834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b5de8b72478ba40800000000000000
+      internalID: 5384181068476537645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 89
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8e743c2042b6280800000000000000
+      internalID: -9049099431986075412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_9
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 62
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d874947fb7f495c10800000000000000
+      internalID: 2042751299837577101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3cde6b25a32de00800000000000000
+      internalID: 1067980188570993606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 34
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cc5451a20383320800000000000000
+      internalID: 2537831347326930059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_12
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 67
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbafd146c3343cac0800000000000000
+      internalID: -3836148530932745537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_13
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 24
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb331af04931dd50800000000000000
+      internalID: 6760247466896079860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_14
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 190
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109c54725a1d97f20800000000000000
+      internalID: 3420995899223296257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_15
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91545bf86d244fbf0800000000000000
+      internalID: -291534586570783463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_16
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd947a47ff0d6010800000000000000
+      internalID: 1183619831848803780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_17
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 193
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ad074dc888fcf20800000000000000
+      internalID: 3445122378402683478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 32
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252a39bdf565008d0800000000000000
+      internalID: -2882208791811349934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_19
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 75
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe42916a22e44a10800000000000000
+      internalID: 1892886415055933118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_20
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d11347cee8ac4840800000000000000
+      internalID: 5209724612459565525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_21
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 84
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecd39103d761d4b0800000000000000
+      internalID: -5417434720787768087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_22
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 24
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec96970add0eaba0800000000000000
+      internalID: -6075903617194877714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_23
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 32
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bc18637bcd30a90800000000000000
+      internalID: -7348787487486915748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_24
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 51
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12c0d86b13790e70800000000000000
+      internalID: 9081916685129138719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_25
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 5
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a89f7d2c5b1cd40800000000000000
+      internalID: 5602959259877345802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_26
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69cf94d8e24762b0800000000000000
+      internalID: -5591426844590093970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_27
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390830b2847e516c0800000000000000
+      internalID: -4173175182543585133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_28
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa12afc4da8ef490800000000000000
+      internalID: -7710572865390503250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_29
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 5
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e476e436bdb6530800000000000000
+      internalID: 3849411526081859205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_30
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 21
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700458fdd6a0d0900800000000000000
+      internalID: 652188988056354823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_31
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 5
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb078938360eb4e0800000000000000
+      internalID: -1964125548933870664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_32
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 16
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e506b032a49fd6720800000000000000
+      internalID: 2841201036751495262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_33
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 62
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e2de02ad0d123c0800000000000000
+      internalID: -4385994926808289772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_34
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 32
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222d00376fe10bba0800000000000000
+      internalID: -6075321853482577374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_35
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 11
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ba680b4b5d48c50800000000000000
+      internalID: 6666688320447621905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_36
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 27
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bb74d4eaeac4230800000000000000
+      internalID: 3624463863770495828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_37
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 7
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641f933610cf3c7f0800000000000000
+      internalID: -593353642992864954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_38
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 70
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea779817e6b2f460800000000000000
+      internalID: 7274077451823053549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_39
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 23
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a129501e53bc4560800000000000000
+      internalID: 7299406312643305892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Branch_Lanterns_TopLeft_40
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 67
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2bd81e3713a9320800000000000000
+      internalID: 2565417311516078776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Prop_Branch_Lanterns_TopLeft_0: 1403107115094315109
+      Prop_Branch_Lanterns_TopLeft_1: 5085857861639544810
+      Prop_Branch_Lanterns_TopLeft_10: 1067980188570993606
+      Prop_Branch_Lanterns_TopLeft_11: 2537831347326930059
+      Prop_Branch_Lanterns_TopLeft_12: -3836148530932745537
+      Prop_Branch_Lanterns_TopLeft_13: 6760247466896079860
+      Prop_Branch_Lanterns_TopLeft_14: 3420995899223296257
+      Prop_Branch_Lanterns_TopLeft_15: -291534586570783463
+      Prop_Branch_Lanterns_TopLeft_16: 1183619831848803780
+      Prop_Branch_Lanterns_TopLeft_17: 3445122378402683478
+      Prop_Branch_Lanterns_TopLeft_18: -2882208791811349934
+      Prop_Branch_Lanterns_TopLeft_19: 1892886415055933118
+      Prop_Branch_Lanterns_TopLeft_2: 3563875087721985925
+      Prop_Branch_Lanterns_TopLeft_20: 5209724612459565525
+      Prop_Branch_Lanterns_TopLeft_21: -5417434720787768087
+      Prop_Branch_Lanterns_TopLeft_22: -6075903617194877714
+      Prop_Branch_Lanterns_TopLeft_23: -7348787487486915748
+      Prop_Branch_Lanterns_TopLeft_24: 9081916685129138719
+      Prop_Branch_Lanterns_TopLeft_25: 5602959259877345802
+      Prop_Branch_Lanterns_TopLeft_26: -5591426844590093970
+      Prop_Branch_Lanterns_TopLeft_27: -4173175182543585133
+      Prop_Branch_Lanterns_TopLeft_28: -7710572865390503250
+      Prop_Branch_Lanterns_TopLeft_29: 3849411526081859205
+      Prop_Branch_Lanterns_TopLeft_3: -663649517016801453
+      Prop_Branch_Lanterns_TopLeft_30: 652188988056354823
+      Prop_Branch_Lanterns_TopLeft_31: -1964125548933870664
+      Prop_Branch_Lanterns_TopLeft_32: 2841201036751495262
+      Prop_Branch_Lanterns_TopLeft_33: -4385994926808289772
+      Prop_Branch_Lanterns_TopLeft_34: -6075321853482577374
+      Prop_Branch_Lanterns_TopLeft_35: 6666688320447621905
+      Prop_Branch_Lanterns_TopLeft_36: 3624463863770495828
+      Prop_Branch_Lanterns_TopLeft_37: -593353642992864954
+      Prop_Branch_Lanterns_TopLeft_38: 7274077451823053549
+      Prop_Branch_Lanterns_TopLeft_39: 7299406312643305892
+      Prop_Branch_Lanterns_TopLeft_4: -5153304575348585426
+      Prop_Branch_Lanterns_TopLeft_40: 2565417311516078776
+      Prop_Branch_Lanterns_TopLeft_5: -5473203514525288060
+      Prop_Branch_Lanterns_TopLeft_6: -6000843555622689834
+      Prop_Branch_Lanterns_TopLeft_7: 5384181068476537645
+      Prop_Branch_Lanterns_TopLeft_8: -9049099431986075412
+      Prop_Branch_Lanterns_TopLeft_9: 2042751299837577101
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1560 @@
+fileFormatVersion: 2
+guid: 6d0fa360c0709a441beecd05c2057fd9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5591082643288022293
+    second: Prop_Mosque_Side_0
+  - first:
+      213: -3231741056529203682
+    second: Prop_Mosque_Side_1
+  - first:
+      213: 4169297590305128578
+    second: Prop_Mosque_Side_2
+  - first:
+      213: 9063281720042512543
+    second: Prop_Mosque_Side_3
+  - first:
+      213: -7111706859665009252
+    second: Prop_Mosque_Side_4
+  - first:
+      213: 3762913923561231192
+    second: Prop_Mosque_Side_5
+  - first:
+      213: 6543355628985052120
+    second: Prop_Mosque_Side_6
+  - first:
+      213: 4805516739943515247
+    second: Prop_Mosque_Side_7
+  - first:
+      213: 8260968491755389457
+    second: Prop_Mosque_Side_8
+  - first:
+      213: 7218096832954248116
+    second: Prop_Mosque_Side_9
+  - first:
+      213: 8006273160483054826
+    second: Prop_Mosque_Side_10
+  - first:
+      213: -3505716951890907486
+    second: Prop_Mosque_Side_11
+  - first:
+      213: -1960841588894185514
+    second: Prop_Mosque_Side_12
+  - first:
+      213: -7113695594247244051
+    second: Prop_Mosque_Side_13
+  - first:
+      213: 8221745159637596604
+    second: Prop_Mosque_Side_14
+  - first:
+      213: 4091057878790661299
+    second: Prop_Mosque_Side_15
+  - first:
+      213: 6762821770885839843
+    second: Prop_Mosque_Side_16
+  - first:
+      213: 9098487915391725813
+    second: Prop_Mosque_Side_17
+  - first:
+      213: -598648376669293428
+    second: Prop_Mosque_Side_18
+  - first:
+      213: -5607011765507585724
+    second: Prop_Mosque_Side_19
+  - first:
+      213: -4104745033672324019
+    second: Prop_Mosque_Side_20
+  - first:
+      213: -1638639777795245951
+    second: Prop_Mosque_Side_21
+  - first:
+      213: 2483728615593499040
+    second: Prop_Mosque_Side_22
+  - first:
+      213: 5913852654696189798
+    second: Prop_Mosque_Side_23
+  - first:
+      213: 1173350589535828313
+    second: Prop_Mosque_Side_24
+  - first:
+      213: 7083251409029391973
+    second: Prop_Mosque_Side_25
+  - first:
+      213: 7198381094575033004
+    second: Prop_Mosque_Side_26
+  - first:
+      213: -5033513070286147077
+    second: Prop_Mosque_Side_27
+  - first:
+      213: 4815258937107033451
+    second: Prop_Mosque_Side_28
+  - first:
+      213: -5721076166000937458
+    second: Prop_Mosque_Side_29
+  - first:
+      213: -2583518185198558728
+    second: Prop_Mosque_Side_30
+  - first:
+      213: 6268528833254070958
+    second: Prop_Mosque_Side_31
+  - first:
+      213: -5201124802824712735
+    second: Prop_Mosque_Side_32
+  - first:
+      213: 3039420894839021471
+    second: Prop_Mosque_Side_33
+  - first:
+      213: 9087906011396572357
+    second: Prop_Mosque_Side_34
+  - first:
+      213: -977805604384055023
+    second: Prop_Mosque_Side_35
+  - first:
+      213: 6551647254306206255
+    second: Prop_Mosque_Side_36
+  - first:
+      213: 6184081608529190996
+    second: Prop_Mosque_Side_37
+  - first:
+      213: 1605539391464658941
+    second: Prop_Mosque_Side_38
+  - first:
+      213: -7041562967073464894
+    second: Prop_Mosque_Side_39
+  - first:
+      213: 7795093573739558869
+    second: Prop_Mosque_Side_40
+  - first:
+      213: -1723482362950297861
+    second: Prop_Mosque_Side_41
+  - first:
+      213: 1557604593534759836
+    second: Prop_Mosque_Side_42
+  - first:
+      213: -9050512069748023891
+    second: Prop_Mosque_Side_43
+  - first:
+      213: -8694979346358883731
+    second: Prop_Mosque_Side_44
+  - first:
+      213: 1704419138211653614
+    second: Prop_Mosque_Side_45
+  - first:
+      213: 5160918473291769034
+    second: Prop_Mosque_Side_46
+  - first:
+      213: -5226242274339330954
+    second: Prop_Mosque_Side_47
+  - first:
+      213: 1085526322787646975
+    second: Prop_Mosque_Side_48
+  - first:
+      213: -5371236086182541488
+    second: Prop_Mosque_Side_49
+  - first:
+      213: 1137125065949060753
+    second: Prop_Mosque_Side_50
+  - first:
+      213: -7360984569057732998
+    second: Prop_Mosque_Side_51
+  - first:
+      213: 1796058543148820936
+    second: Prop_Mosque_Side_52
+  - first:
+      213: -5708616962125654552
+    second: Prop_Mosque_Side_53
+  - first:
+      213: 8869123196245304482
+    second: Prop_Mosque_Side_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1152
+        height: 861
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dd80f8a04879d40800000000000000
+      internalID: 5591082643288022293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_1
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 849
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ef78fa1ac8623d0800000000000000
+      internalID: -3231741056529203682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_2
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 852
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280870981125cd930800000000000000
+      internalID: 4169297590305128578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_3
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 856
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90ec6e74be37cd70800000000000000
+      internalID: 9063281720042512543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_4
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 850
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9555f26a442e4d90800000000000000
+      internalID: -7111706859665009252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_5
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 695
+        width: 41
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8531d36d64e883430800000000000000
+      internalID: 3762913923561231192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_6
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 836
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbe4b0c64baeca50800000000000000
+      internalID: 6543355628985052120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_7
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 838
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64c686a300a0b240800000000000000
+      internalID: 4805516739943515247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_8
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 798
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11246c3231bd4a270800000000000000
+      internalID: 8260968491755389457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_9
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 260
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb2c9293d4db2460800000000000000
+      internalID: 7218096832954248116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_10
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 245
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae42659350ffb1f60800000000000000
+      internalID: 8006273160483054826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_11
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 253
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae2a7f9101395fc0800000000000000
+      internalID: -3505716951890907486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_12
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 250
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d74621c6f0b9c4e0800000000000000
+      internalID: -1960841588894185514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_13
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 237
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6b1a80c83174d90800000000000000
+      internalID: -7113695594247244051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_14
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 234
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb97cf979a1891270800000000000000
+      internalID: 8221745159637596604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_15
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 223
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b461e4277b56c830800000000000000
+      internalID: 4091057878790661299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_16
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 209
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebbde4d19e5add50800000000000000
+      internalID: 6762821770885839843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_17
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 189
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0bb1e9d82544e70800000000000000
+      internalID: 9098487915391725813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_18
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 160
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c843343297c21b7f0800000000000000
+      internalID: -598648376669293428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_19
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 143
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4490c79a184ef22b0800000000000000
+      internalID: -5607011765507585724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_20
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 130
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c8966c3240907c0800000000000000
+      internalID: -4104745033672324019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_21
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 129
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18870b1ddc16249e0800000000000000
+      internalID: -1638639777795245951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_22
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 120
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a95cea340af77220800000000000000
+      internalID: 2483728615593499040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_23
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 114
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fca2118a9321250800000000000000
+      internalID: 5913852654696189798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_24
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 25
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959374ef424984010800000000000000
+      internalID: 1173350589535828313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_25
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 44
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5666bf9b0a3cc4260800000000000000
+      internalID: 7083251409029391973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_26
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 26
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa48048779c5e360800000000000000
+      internalID: 7198381094575033004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_27
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1fe41088e552ab0800000000000000
+      internalID: -5033513070286147077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_28
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 19
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d2acfad7c33d240800000000000000
+      internalID: 4815258937107033451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_29
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 26
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e067f80e987aa90b0800000000000000
+      internalID: -5721076166000937458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_30
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 26
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f16a7c06ef752cd0800000000000000
+      internalID: -2583518185198558728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_31
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 31
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa176203c94ef650800000000000000
+      internalID: 6268528833254070958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_32
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 12
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edc82f6c84e1d7b0800000000000000
+      internalID: -5201124802824712735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_33
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 6
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f97c743313e2a20800000000000000
+      internalID: 3039420894839021471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_34
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 18
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c40e691e5abe1e70800000000000000
+      internalID: 9087906011396572357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_35
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1116d43cbf22e62f0800000000000000
+      internalID: -977805604384055023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_36
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 18
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22b59637702cea50800000000000000
+      internalID: 6551647254306206255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_37
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 5
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450a862557542d550800000000000000
+      internalID: 6184081608529190996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_38
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 14
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7d52de195084610800000000000000
+      internalID: 1605539391464658941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_39
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 11
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd5a0c0ac7574e90800000000000000
+      internalID: -7041562967073464894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_40
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 12
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d73dad1e4cbd2c60800000000000000
+      internalID: 7795093573739558869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_41
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 14
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf652bb1ce5f418e0800000000000000
+      internalID: -1723482362950297861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_42
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93f7221029bd9510800000000000000
+      internalID: 1557604593534759836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_43
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 6
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad9847693f166280800000000000000
+      internalID: -9050512069748023891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_44
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 10
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6aabea3a5a355780800000000000000
+      internalID: -8694979346358883731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_45
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7ab710d2057a710800000000000000
+      internalID: 1704419138211653614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_46
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 0
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4ae4bf1044f9740800000000000000
+      internalID: 5160918473291769034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_47
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 0
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674efdf5758a877b0800000000000000
+      internalID: -5226242274339330954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_48
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 5
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdf7107070901f00800000000000000
+      internalID: 1085526322787646975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_49
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 5
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0578456dc398575b0800000000000000
+      internalID: -5371236086182541488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_50
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 7
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e16150931e7cf00800000000000000
+      internalID: 1137125065949060753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_51
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a769e2cd88788d990800000000000000
+      internalID: -7360984569057732998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_52
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9e034aab1ece810800000000000000
+      internalID: 1796058543148820936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_53
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e51bb55e1be6c0b0800000000000000
+      internalID: -5708616962125654552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Mosque_Side_54
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 0
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4e06d6e84751b70800000000000000
+      internalID: 8869123196245304482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Prop_Mosque_Side_0: 5591082643288022293
+      Prop_Mosque_Side_1: -3231741056529203682
+      Prop_Mosque_Side_10: 8006273160483054826
+      Prop_Mosque_Side_11: -3505716951890907486
+      Prop_Mosque_Side_12: -1960841588894185514
+      Prop_Mosque_Side_13: -7113695594247244051
+      Prop_Mosque_Side_14: 8221745159637596604
+      Prop_Mosque_Side_15: 4091057878790661299
+      Prop_Mosque_Side_16: 6762821770885839843
+      Prop_Mosque_Side_17: 9098487915391725813
+      Prop_Mosque_Side_18: -598648376669293428
+      Prop_Mosque_Side_19: -5607011765507585724
+      Prop_Mosque_Side_2: 4169297590305128578
+      Prop_Mosque_Side_20: -4104745033672324019
+      Prop_Mosque_Side_21: -1638639777795245951
+      Prop_Mosque_Side_22: 2483728615593499040
+      Prop_Mosque_Side_23: 5913852654696189798
+      Prop_Mosque_Side_24: 1173350589535828313
+      Prop_Mosque_Side_25: 7083251409029391973
+      Prop_Mosque_Side_26: 7198381094575033004
+      Prop_Mosque_Side_27: -5033513070286147077
+      Prop_Mosque_Side_28: 4815258937107033451
+      Prop_Mosque_Side_29: -5721076166000937458
+      Prop_Mosque_Side_3: 9063281720042512543
+      Prop_Mosque_Side_30: -2583518185198558728
+      Prop_Mosque_Side_31: 6268528833254070958
+      Prop_Mosque_Side_32: -5201124802824712735
+      Prop_Mosque_Side_33: 3039420894839021471
+      Prop_Mosque_Side_34: 9087906011396572357
+      Prop_Mosque_Side_35: -977805604384055023
+      Prop_Mosque_Side_36: 6551647254306206255
+      Prop_Mosque_Side_37: 6184081608529190996
+      Prop_Mosque_Side_38: 1605539391464658941
+      Prop_Mosque_Side_39: -7041562967073464894
+      Prop_Mosque_Side_4: -7111706859665009252
+      Prop_Mosque_Side_40: 7795093573739558869
+      Prop_Mosque_Side_41: -1723482362950297861
+      Prop_Mosque_Side_42: 1557604593534759836
+      Prop_Mosque_Side_43: -9050512069748023891
+      Prop_Mosque_Side_44: -8694979346358883731
+      Prop_Mosque_Side_45: 1704419138211653614
+      Prop_Mosque_Side_46: 5160918473291769034
+      Prop_Mosque_Side_47: -5226242274339330954
+      Prop_Mosque_Side_48: 1085526322787646975
+      Prop_Mosque_Side_49: -5371236086182541488
+      Prop_Mosque_Side_5: 3762913923561231192
+      Prop_Mosque_Side_50: 1137125065949060753
+      Prop_Mosque_Side_51: -7360984569057732998
+      Prop_Mosque_Side_52: 1796058543148820936
+      Prop_Mosque_Side_53: -5708616962125654552
+      Prop_Mosque_Side_54: 8869123196245304482
+      Prop_Mosque_Side_6: 6543355628985052120
+      Prop_Mosque_Side_7: 4805516739943515247
+      Prop_Mosque_Side_8: 8260968491755389457
+      Prop_Mosque_Side_9: 7218096832954248116
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
